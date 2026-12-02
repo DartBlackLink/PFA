@@ -114,7 +114,7 @@ La [web pública de EcoLogística Huancayo](https://ecologistica-huancayo-web.wa
 
 Este corte sustituye la ausencia de URL/proveedor indicada al 18/11; los resultados históricos conservan su fecha. No se publicaron cambios en GitHub ni se ejecutó Actions. El workflow preparado para VPS requiere adaptarse a Wasmer y comprobarse; la carga actual fue manual. SUS sigue sin respuestas reales y la aceptación formal continúa por realizar. No se declaran aprobados esos requisitos por disponer de URL.
 
-## Semana 16 - Cierre final y preparación de sustentación
+## Semana 16 - Cierre final
 
 Actualización del 20/11/2026: se continúan los anexos de control y cierre con siete reportes independientes, datos reales de Jira y un ejemplo EVM con importes de referencia, sin ejecución financiera acreditada. El proyecto es individual. No se inventan gastos, valoraciones humanas o aceptación formal. CI y pruebas de GitHub aprobaron el 20/11; la publicación en Wasmer fue manual. Este es un corte posterior a las notas históricas anteriores.
 
