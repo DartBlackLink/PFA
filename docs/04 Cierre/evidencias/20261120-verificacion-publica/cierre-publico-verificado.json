@@ -1,0 +1,91 @@
+{
+  "date": "2026-11-20T20:50:46.630266+00:00",
+  "route_id": "16536b5a-2a51-4079-9b59-7b6fc861fc13",
+  "qa_order_id": "533a4d69-be0c-4a5c-96a9-01b5eca53114",
+  "route_state": "FINALIZADA",
+  "version": 2,
+  "version_received": 2,
+  "geometry_in_huancayo": true,
+  "old_orders_unchanged": 3,
+  "old_route_and_delivery_timestamps_unchanged": true,
+  "neon_read_only_verified": true,
+  "neon_route": {
+    "estado": "FINALIZADA",
+    "version": 2,
+    "version_recibida": 2,
+    "iniciado_en": "2026-11-20 20:46:26.232409+00:00",
+    "finalizado_en": "2026-11-20 20:50:07.440728+00:00"
+  },
+  "neon_deliveries": [
+    {
+      "pedido_id": "533a4d69-be0c-4a5c-96a9-01b5eca53114",
+      "estado_entrega": "ENTREGADO",
+      "entregado_en": "2026-11-20 20:50:07.440728+00:00"
+    }
+  ],
+  "neon_revisions": [
+    {
+      "version_base": 1,
+      "estado": "APROBADA",
+      "recibido_en": "2026-11-20 20:48:56.687707+00:00"
+    }
+  ],
+  "pdf_header_verified": true,
+  "http_checks": [
+    {
+      "method": "POST",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/auth/login",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/auth/login",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/orders/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/routes/",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/routes/a3b77843-2c79-4c6b-a338-0c42a380d87a",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/routes/a3b77843-2c79-4c6b-a338-0c42a380d87a",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://ecologistica-huancayo-api.wasmer.app/api/v1/reports/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/pdf",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "https://api.github.com/repos/DartBlackLink/PFA/actions/runs?per_page=8",
+      "status": 200
+    }
+  ],
+  "browser_flow_evidence": "01,04,05,06,07 JPEG; UI operations performed with CUA",
+  "congestion": "Synthetic, not live traffic",
+  "route_improvement_claimed": false,
+  "no_secrets_printed": true,
+  "application_source_modified": false
+}

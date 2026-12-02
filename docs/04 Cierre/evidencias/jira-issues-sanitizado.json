@@ -1,0 +1,299 @@
+{
+  "captured_date": "2026-11-20",
+  "site": "https://ecologistica.atlassian.net",
+  "jql": "project = EHAPP AND key >= EHAPP-8 AND key <= EHAPP-24 ORDER BY key ASC",
+  "isLast": true,
+  "storyPointsField": "customfield_10039",
+  "sprintField": "customfield_10020",
+  "issues": [
+    {
+      "key": "EHAPP-8",
+      "summary": "EN-001 — Base técnica reproducible",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:18:37.890-0500",
+      "updated": "2026-11-18T14:52:24.899-0500",
+      "resolutiondate": "2026-09-27T16:54:25.847-0500",
+      "storyPoints": 3,
+      "sprints": [
+        {
+          "id": 35,
+          "name": "EHAPP Sprint 1"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-9",
+      "summary": "US-001 — Acceso y autorización básica",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:39:29.318-0500",
+      "updated": "2026-11-18T14:52:26.266-0500",
+      "resolutiondate": "2026-10-02T14:42:32.595-0500",
+      "storyPoints": 3,
+      "sprints": [
+        {
+          "id": 35,
+          "name": "EHAPP Sprint 1"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-10",
+      "summary": "US-002 — Gestión de flota",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:41:02.725-0500",
+      "updated": "2026-11-18T14:52:27.627-0500",
+      "resolutiondate": "2026-10-09T13:57:42.655-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 36,
+          "name": "EHAPP Sprint 2"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-11",
+      "summary": "US-003 — Gestión básica de conductores",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:42:30.034-0500",
+      "updated": "2026-11-18T14:52:29.072-0500",
+      "resolutiondate": "2026-10-09T13:57:45.505-0500",
+      "storyPoints": 3,
+      "sprints": [
+        {
+          "id": 36,
+          "name": "EHAPP Sprint 2"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-12",
+      "summary": "US-004 — Gestión de pedidos",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:43:33.477-0500",
+      "updated": "2026-11-18T14:52:30.252-0500",
+      "resolutiondate": "2026-10-09T13:57:47.669-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 36,
+          "name": "EHAPP Sprint 2"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-13",
+      "summary": "US-005 — Generar rutas optimizadas",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:44:21.826-0500",
+      "updated": "2026-11-20T14:56:45.997-0500",
+      "resolutiondate": "2026-11-20T14:56:45.975-0500",
+      "storyPoints": 13,
+      "sprints": [
+        {
+          "id": 37,
+          "name": "EHAPP Sprint 3"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-14",
+      "summary": "EN-002 — Rendimiento del motor",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:45:27.284-0500",
+      "updated": "2026-11-20T14:56:50.638-0500",
+      "resolutiondate": "2026-11-20T14:56:50.614-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 70,
+          "name": "EHAPP Sprint 4"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-15",
+      "summary": "US-006 — Visualizar rutas en mapa",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:46:24.029-0500",
+      "updated": "2026-11-20T14:56:53.222-0500",
+      "resolutiondate": "2026-11-20T14:56:53.201-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 70,
+          "name": "EHAPP Sprint 4"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-16",
+      "summary": "US-007 — Consultar dashboard esencial",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:47:19.020-0500",
+      "updated": "2026-11-20T14:56:56.116-0500",
+      "resolutiondate": "2026-11-20T14:56:56.096-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 70,
+          "name": "EHAPP Sprint 4"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-17",
+      "summary": "EN-003 — Seguridad y privacidad",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:48:15.590-0500",
+      "updated": "2026-11-20T14:57:02.557-0500",
+      "resolutiondate": "2026-11-20T14:57:02.536-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 71,
+          "name": "EHAPP Sprint 5"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-18",
+      "summary": "EN-004 — Accesibilidad y experiencia mínima",
+      "status": "En curso",
+      "statusId": "3",
+      "statusCategory": "indeterminate",
+      "created": "2026-09-27T15:49:10.810-0500",
+      "updated": "2026-11-18T14:53:25.222-0500",
+      "resolutiondate": null,
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 72,
+          "name": "EHAPP Sprint 6"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-19",
+      "summary": "US-008 — Generar reporte PDF básico",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:49:43.470-0500",
+      "updated": "2026-11-20T14:57:05.206-0500",
+      "resolutiondate": "2026-11-20T14:57:05.183-0500",
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 71,
+          "name": "EHAPP Sprint 5"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-20",
+      "summary": "US-010 — Registrar incidencia operativa",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:50:21.833-0500",
+      "updated": "2026-11-20T14:57:07.813-0500",
+      "resolutiondate": "2026-11-20T14:57:07.804-0500",
+      "storyPoints": 3,
+      "sprints": [
+        {
+          "id": 71,
+          "name": "EHAPP Sprint 5"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-21",
+      "summary": "US-009 — Reoptimizar una planificación",
+      "status": "Finalizada",
+      "statusId": "10038",
+      "statusCategory": "done",
+      "created": "2026-09-27T15:51:04.560-0500",
+      "updated": "2026-11-20T14:57:10.300-0500",
+      "resolutiondate": "2026-11-20T14:57:10.279-0500",
+      "storyPoints": 8,
+      "sprints": [
+        {
+          "id": 71,
+          "name": "EHAPP Sprint 5"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-22",
+      "summary": "EN-005 — Pruebas, documentación y entrega",
+      "status": "En curso",
+      "statusId": "3",
+      "statusCategory": "indeterminate",
+      "created": "2026-09-27T15:51:46.570-0500",
+      "updated": "2026-11-18T14:53:27.617-0500",
+      "resolutiondate": null,
+      "storyPoints": 3,
+      "sprints": [
+        {
+          "id": 72,
+          "name": "EHAPP Sprint 6"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-23",
+      "summary": "US-011 — Preferencias de cliente",
+      "status": "En curso",
+      "statusId": "3",
+      "statusCategory": "indeterminate",
+      "created": "2026-09-27T15:52:26.908-0500",
+      "updated": "2026-11-18T14:53:30.301-0500",
+      "resolutiondate": null,
+      "storyPoints": 3,
+      "sprints": [
+        {
+          "id": 72,
+          "name": "EHAPP Sprint 6"
+        }
+      ]
+    },
+    {
+      "key": "EHAPP-24",
+      "summary": "US-012 — Equivalencia ambiental simplificada",
+      "status": "En curso",
+      "statusId": "3",
+      "statusCategory": "indeterminate",
+      "created": "2026-09-27T15:53:07.576-0500",
+      "updated": "2026-11-18T14:53:33.116-0500",
+      "resolutiondate": null,
+      "storyPoints": 5,
+      "sprints": [
+        {
+          "id": 72,
+          "name": "EHAPP Sprint 6"
+        }
+      ]
+    }
+  ]
+}

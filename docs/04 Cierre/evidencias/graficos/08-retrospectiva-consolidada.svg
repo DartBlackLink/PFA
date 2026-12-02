@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1080" height="660" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1080 660" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1080" height="660"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-660)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1080" height="660" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="621" style="font-family: ClosureBold; font-size: 23px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Radiador de retrospectiva consolidada</text>
+			<text x="35" y="592" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1184) scale(1,-1)">Elaborado al corte desde retrospectivas existentes; no prueba una reunión de cierre celebrada.</text>
+			<text x="35" y="23" style="font-family: ClosureArial; font-size: 11px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,46) scale(1,-1)">RECONSTRUCCIÓN / retrospectivas documentadas · EcoLogística Huancayo · corte 20/11/2026</text>
+			<rect x="35" y="115" width="330" height="430" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="35" y="495" width="330" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,50%,40%); fill-rule: evenodd;"/>
+			<text x="50" y="512" style="font-family: ClosureBold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1024) scale(1,-1)">Mantener</text>
+			<text x="50" y="450" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,900) scale(1,-1)">Conservar datos y evidencia</text>
+			<text x="50" y="374" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,748) scale(1,-1)">Contrastar UI, API y base</text>
+			<text x="50" y="298" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,596) scale(1,-1)">Probar rechazo sin escritura</text>
+			<text x="50" y="222" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,444) scale(1,-1)">Mantener historia del fallo</text>
+			<rect x="385" y="115" width="330" height="430" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="385" y="495" width="330" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,47%,8%); fill-rule: evenodd;"/>
+			<text x="400" y="512" style="font-family: ClosureBold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1024) scale(1,-1)">Mejorar</text>
+			<text x="400" y="450" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,900) scale(1,-1)">Registrar tiempos y costos</text>
+			<text x="400" y="374" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,748) scale(1,-1)">No confundir prueba con SUS</text>
+			<text x="400" y="298" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,596) scale(1,-1)">Acordar calendario real</text>
+			<text x="400" y="222" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,444) scale(1,-1)">No depender solo de health</text>
+			<rect x="735" y="115" width="330" height="430" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="735" y="495" width="330" height="50" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,38%,67%); fill-rule: evenodd;"/>
+			<text x="750" y="512" style="font-family: ClosureBold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1024) scale(1,-1)">Acciones</text>
+			<text x="750" y="450" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,900) scale(1,-1)">Jordy: reunir SUS real</text>
+			<text x="750" y="374" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,748) scale(1,-1)">Jordy: automatizar CD Wasmer</text>
+			<text x="750" y="298" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,596) scale(1,-1)">Jordy: registrar EVM real</text>
+			<text x="750" y="222" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,444) scale(1,-1)">Jordy: grabar video final</text>
+		</g>
+	</g>
+</svg>

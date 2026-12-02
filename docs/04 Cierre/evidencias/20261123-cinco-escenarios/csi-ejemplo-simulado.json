@@ -1,0 +1,18 @@
+{
+  "tipo": "EJEMPLO_SIMULADO_NO_APLICADO",
+  "fecha_generacion": "2026-11-23",
+  "fecha_aplicacion": null,
+  "participantes_reales": 0,
+  "respuestas_humanas_reales": 0,
+  "identidad_participante": null,
+  "caso_algebraico": "SIM-01",
+  "C1": 4,
+  "C2": 5,
+  "C3": 4,
+  "C4": 4,
+  "CSI_ejemplo": "81.2500",
+  "CSI_real": null,
+  "formula_propuesta": "((C1+C2+C3+C4)-4)/16*100",
+  "naturaleza": "Cuestionario propio propuesto; no escala validada ni dato recogido de una persona.",
+  "evm_para_burbuja": "También simulado: EV 425000, PV 450000, AC 440000; no contabilidad real."
+}

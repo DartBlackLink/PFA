@@ -1,0 +1,9 @@
+paquete,horas_estimadas,tarifa_referencial_PEN_h,subtotal_estimado_PEN,naturaleza
+Análisis y modelado,24,20.00,480.00,Estimación de esfuerzo; no parte de horas ejecutadas
+"Backend, datos y migraciones",48,20.00,960.00,Estimación de esfuerzo; no parte de horas ejecutadas
+Web ADMIN: gestión y formularios,44,20.00,880.00,Estimación de esfuerzo; no parte de horas ejecutadas
+Web REPARTIDOR: operación y permisos,32,20.00,640.00,Estimación de esfuerzo; no parte de horas ejecutadas
+"Optimización, mapas e incidencias",44,20.00,880.00,Estimación de esfuerzo; no parte de horas ejecutadas
+"QA, seguridad y responsive",36,20.00,720.00,Estimación de esfuerzo; no parte de horas ejecutadas
+Documentación y cierre,24,20.00,480.00,Estimación de esfuerzo; no parte de horas ejecutadas
+Publicación y transferencia técnica,16,20.00,320.00,Estimación de esfuerzo; no parte de horas ejecutadas

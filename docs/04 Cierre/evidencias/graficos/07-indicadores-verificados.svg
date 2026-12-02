@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1080" height="660" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1080 660" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1080" height="660"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-660)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1080" height="660" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="621" style="font-family: ClosureBold; font-size: 23px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Indicadores seleccionados: unidades separadas</text>
+			<text x="35" y="592" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1184) scale(1,-1)">Las barras no se promedian: éxito de pruebas, SP y cobertura significan cosas diferentes.</text>
+			<text x="35" y="23" style="font-family: ClosureArial; font-size: 11px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,46) scale(1,-1)">REAL / Jira + GitHub + cobertura local · EcoLogística Huancayo · corte 20/11/2026</text>
+			<text x="50" y="522" style="font-family: ClosureArial; font-size: 16px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,1044) scale(1,-1)">E2E GitHub 20/11: 30/30</text>
+			<rect x="50" y="490" width="870" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="50" y="490" width="870.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,50%,40%); fill-rule: evenodd;"/>
+			<text x="935" y="492" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,50%,40%); stroke:none;" transform="translate(0,984) scale(1,-1)">100.00 %</text>
+			<text x="50" y="422" style="font-family: ClosureArial; font-size: 16px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,844) scale(1,-1)">Regresiones accesibilidad GitHub: 15/15</text>
+			<rect x="50" y="390" width="870" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="50" y="390" width="870.0" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,50%,40%); fill-rule: evenodd;"/>
+			<text x="935" y="392" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,50%,40%); stroke:none;" transform="translate(0,784) scale(1,-1)">100.00 %</text>
+			<text x="50" y="322" style="font-family: ClosureArial; font-size: 16px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,644) scale(1,-1)">Jira Done: 68/84 SP</text>
+			<rect x="50" y="290" width="870" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="50" y="290" width="704.2857142857142" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,38%,67%); fill-rule: evenodd;"/>
+			<text x="935" y="292" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,38%,67%); stroke:none;" transform="translate(0,584) scale(1,-1)">80.95 %</text>
+			<text x="50" y="222" style="font-family: ClosureArial; font-size: 16px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,444) scale(1,-1)">Cobertura combinada backend local 18/11</text>
+			<rect x="50" y="190" width="870" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,93%,96%); fill-rule: evenodd;"/>
+			<rect x="50" y="190" width="783.54375" height="18" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,38%,67%); fill-rule: evenodd;"/>
+			<text x="935" y="192" style="font-family: ClosureArial; font-size: 14px;fill: rgb(12%,38%,67%); stroke:none;" transform="translate(0,384) scale(1,-1)">90.06 %</text>
+			<text x="50" y="70" style="font-family: ClosureArial; font-size: 12px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,140) scale(1,-1)">No hay puntaje SUS ni CSI humano. Los 68 SP no representan 80,95 % de aceptación docente.</text>
+		</g>
+	</g>
+</svg>

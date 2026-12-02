@@ -1,0 +1,56 @@
+[
+  {
+    "id": 44778415262,
+    "name": "Produccion EcoLogistica",
+    "head_sha": "2d5876a463c4d2d28f7e62ca61a8206fecc35551",
+    "status": "completed",
+    "conclusion": "skipped",
+    "html_url": "https://github.com/DartBlackLink/PFA/actions/runs/44778415262",
+    "created_at": "2026-11-20T16:56:48Z"
+  },
+  {
+    "id": 44776357136,
+    "name": "CI EcoLogistica",
+    "head_sha": "2d5876a463c4d2d28f7e62ca61a8206fecc35551",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/DartBlackLink/PFA/actions/runs/44776357136",
+    "created_at": "2026-11-20T16:44:21Z"
+  },
+  {
+    "id": 44776356843,
+    "name": "Pruebas EcoLogistica",
+    "head_sha": "2d5876a463c4d2d28f7e62ca61a8206fecc35551",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/DartBlackLink/PFA/actions/runs/44776356843",
+    "created_at": "2026-11-20T16:44:21Z"
+  },
+  {
+    "id": 44629256225,
+    "name": "Produccion EcoLogistica",
+    "head_sha": "83d5652f532705779f2f2bbcb1f8298af9b538e1",
+    "status": "completed",
+    "conclusion": "skipped",
+    "html_url": "https://github.com/DartBlackLink/PFA/actions/runs/44629256225",
+    "created_at": "2026-11-19T22:30:28Z"
+  },
+  {
+    "id": 44625847243,
+    "name": "Pruebas EcoLogistica",
+    "head_sha": "83d5652f532705779f2f2bbcb1f8298af9b538e1",
+    "status": "completed",
+    "conclusion": "failure",
+    "html_url": "https://github.com/DartBlackLink/PFA/actions/runs/44625847243",
+    "created_at": "2026-11-19T22:09:22Z"
+  },
+  {
+    "id": 44625847186,
+    "name": "CI EcoLogistica",
+    "head_sha": "83d5652f532705779f2f2bbcb1f8298af9b538e1",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/DartBlackLink/PFA/actions/runs/44625847186",
+    "created_at": "2026-11-19T22:09:22Z"
+  }
+]

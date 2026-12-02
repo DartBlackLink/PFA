@@ -1,0 +1,51 @@
+{
+  "modo": "estimado",
+  "naturaleza": "Ejemplo de cálculo con importes de referencia; no gastos ejecutados ni aceptación acreditada",
+  "fecha_anterior": "2026-11-23",
+  "fecha_actual": "2026-12-02",
+  "moneda": "PEN",
+  "bac": "5500",
+  "periodo_actual": {
+    "pv": "550",
+    "ev": "550",
+    "ac": "560",
+    "sv": "0",
+    "cv": "-10",
+    "spi": "1",
+    "cpi": "0.98214285714285714285714285714285714285714285714286"
+  },
+  "acumulado_actual": {
+    "pv": "4950",
+    "ev": "4675",
+    "ac": "4850",
+    "sv": "-275",
+    "cv": "-175",
+    "spi": "0.94444444444444444444444444444444444444444444444444",
+    "cpi": "0.96391752577319587628865979381443298969072164948454"
+  },
+  "acumulado_anterior": {
+    "pv": "4400",
+    "ev": "4125",
+    "ac": "4290",
+    "sv": "-275",
+    "cv": "-165",
+    "spi": "0.9375",
+    "cpi": "0.96153846153846153846153846153846153846153846153846"
+  },
+  "porcentajes": {
+    "pv": "90.0",
+    "ev": "85.00",
+    "ac": "88.181818181818181818181818181818181818181818181818"
+  },
+  "eac": {
+    "bac_sobre_cpi": "5705.8823529411764705882352941176470588235294117647",
+    "bac_sobre_cpi_por_spi": "6041.5224913494809688581314878892733564013840830450",
+    "ac_mas_saldo_sobre_cpi_por_spi": "5756.2283737024221453287197231833910034602076124568"
+  },
+  "indefinidos": "Un denominador cero produce null; no se publica un índice de cero o infinito como si fuera calculable.",
+  "referencias": {
+    "referencia_linea_base": "ESTIMACION_20261202",
+    "referencia_aceptacion": "VALOR_DE_EJEMPLO_NO_ACEPTACION",
+    "referencia_costos": "VALOR_DE_CALCULO_NO_GASTO"
+  }
+}

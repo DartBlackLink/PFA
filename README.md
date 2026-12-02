@@ -113,3 +113,29 @@ El [control de Semana 14](docs/03%20Implementaci%C3%B3n/Sprint%204/CONTROL_SEMAN
 La [web pública de EcoLogística Huancayo](https://ecologistica-huancayo-web.wasmer.app/) y FastAPI en Wasmer están conectados con Neon. Se comprobaron 41 operaciones/contratos API y 12 comprobaciones de Chromium; el repartidor confirmó por UI la recepción v2 y la última entrega. La persistencia se contrastó directamente en PostgreSQL. [Evidencias y límites](docs/03%20Implementaci%C3%B3n/evidencias/20261119-despliegue-publico/RESULTADOS.md).
 
 Este corte sustituye la ausencia de URL/proveedor indicada al 18/11; los resultados históricos conservan su fecha. No se publicaron cambios en GitHub ni se ejecutó Actions. El workflow preparado para VPS requiere adaptarse a Wasmer y comprobarse; la carga actual fue manual. SUS sigue sin respuestas reales y la aceptación formal continúa por realizar. No se declaran aprobados esos requisitos por disponer de URL.
+
+## Semana 16 - Cierre final y preparación de sustentación
+
+Actualización del 20/11/2026: se continúan los anexos de control y cierre con siete reportes independientes, datos reales de Jira y un ejemplo EVM con importes de referencia, sin ejecución financiera acreditada. El proyecto es individual. No se inventan gastos, valoraciones humanas o aceptación formal. CI y pruebas de GitHub aprobaron el 20/11; la publicación en Wasmer fue manual. Este es un corte posterior a las notas históricas anteriores.
+
+- [01 Reporte de Estado V_1_0_0](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md)
+- [02 Reporte de Variación V_1_0_0](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md)
+- [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md)
+- [04 Tableros de Control - Híbridos V_1_0_0](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md)
+- [05 Radiadores de Información V_1_0_0](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)
+- [06 Reporte Final del Proyecto V_1_0_0](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md)
+- [07 Reporte Final de Lecciones Aprendidas V_1_0_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)
+
+- [Índice y matriz del cierre](docs/04%20Cierre/README.md).
+- El material de video y exposición queda fuera de esta publicación, por decisión del responsable.
+- [Pendientes y forma de completarlos](docs/04%20Cierre/anexos/PENDIENTES_PARA_CIERRE.md).
+- [CI aprobado](https://github.com/DartBlackLink/PFA/actions/runs/44776357136) y [pruebas aprobadas](https://github.com/DartBlackLink/PFA/actions/runs/44776356843).
+
+Según el cronograma recibido, el turno del responsable es el 04/12/2026 de 14:00 a 14:20, America/Lima: diez minutos de gestión y diez de demostración funcional. El video de unos cinco minutos es una entrega aparte; no sustituye automáticamente la demostración en vivo.
+
+Complemento del 23/11/2026: [control de rúbrica y preparación documental de Semana 16](docs/04%20Cierre/anexos/CONTROL_RUBRICA_SEMANA16.md), con cinco escenarios técnicos aprobados, capturas y cálculo EVM reproducible. Son pruebas automatizadas, no cinco personas ni resultados SUS. Video y sustentación se prepararán posteriormente.
+
+
+## Revisión documental de Semana 16 — 02/12/2026
+
+Se mejoraron los siete reportes según ambas consignas, manteniendo sus nombres oficiales. El presupuesto individual estimado es S/5 500 de base y S/550 de reserva de gestión separada. Los importes de referencia permiten explicar EVM y no se presentan como gastos ejecutados. [Reportes vigentes](docs/04%20Cierre/README.md) · [Desglose, supuestos y ciclo de vida](docs/04%20Cierre/anexos/ESTIMACION_COSTOS_V_1_0_0.md) · [Historial de revisión](docs/04%20Cierre/anexos/HISTORIAL_REVISIONES.md). Video y exposición se atenderán después de esta revisión.

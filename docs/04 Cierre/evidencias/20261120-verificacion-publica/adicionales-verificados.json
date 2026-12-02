@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-20T21:03:10.724504+00:00",
+  "checks": [
+    {
+      "path": "/auth/login",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "path": "/clients/?q=QA%20Semana16",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/vehicles/",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "path": "/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "method": "GET",
+      "status": 200
+    }
+  ],
+  "qa_client": {
+    "cliente_id": "969398de-187a-44cf-bba0-706fcf8bf732",
+    "nombre": "QA Semana16 20261120",
+    "contacto": "QA sin contacto personal",
+    "estado": "ACTIVO",
+    "preferencia": {
+      "hora_preferida_inicio": "16:00:00",
+      "hora_preferida_fin": "18:00:00",
+      "punto_referencia": "QA Semana16: entrega simulada en espacio público de Huancayo.",
+      "restriccion_acceso": "Registro de verificación; no corresponde a una entrega comercial."
+    }
+  },
+  "qa_vehicle": {
+    "vehiculo_id": "0578c772-89ec-4a87-a9e0-d30a81b6b241",
+    "placa": "QA-S16-001",
+    "tipo": "FURGON QA SEMANA16",
+    "capacidad_kg": "225.00",
+    "consumo_km_l": "12.000",
+    "factor_emision_kg_km": "0.1800",
+    "anio_fabricacion": 2026,
+    "estado": "ACTIVO"
+  },
+  "incident_resolved": true,
+  "incident": {
+    "evento_id": "ca08dfac-ac9a-4bd3-b84c-7a13b4bed47f",
+    "tipo": "CONGESTION",
+    "descripcion": "QA Semana16: congestión simulada para verificar reoptimización. No es tráfico observado.",
+    "ocurrido_en": "2026-11-20T20:46:46.355000+00:00",
+    "ruta_id": "16536b5a-2a51-4079-9b59-7b6fc861fc13",
+    "repartidor_id": "84eb3028-9b11-4db6-8eb0-e8b4b4cae8c7",
+    "latitud": -12.068046,
+    "longitud": -75.210073,
+    "demora_min": 2,
+    "afectacion": "MEDIA",
+    "fuente": "REPORTE_MANUAL_REPARTIDOR",
+    "resuelto_en": "2026-11-20T20:51:08.160543+00:00",
+    "resolucion": "QA Semana16: flujo validado con versión 2 recibida y entrega simulada finalizada. Cierre del incidente sintético; no congestión real."
+  },
+  "synthetic_records_only": true
+}

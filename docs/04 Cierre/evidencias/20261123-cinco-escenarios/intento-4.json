@@ -1,0 +1,1104 @@
+{
+  "started": "2026-11-23T16:21:11.294Z",
+  "timezone": "America/Lima",
+  "source_sha256": "c521377fe0d804ad07de00b3a61b3726cb5a44f0d049bcd66b7c39362704faf8",
+  "method": "Isolated Chromium contexts of the own public application; scenarios may be selected by --only",
+  "human_participants": 0,
+  "automated_sessions_requested": 3,
+  "sus_responses": 0,
+  "sus_score": null,
+  "csi": null,
+  "operational_writes_allowed": false,
+  "sessions": [
+    {
+      "id": "A03",
+      "role": "admin",
+      "width": 768,
+      "height": 1024,
+      "purpose": "Rutas: consulta de ruta QA finalizada, mapa e historial v2",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "PASS",
+      "started": "2026-11-23T16:21:11.481Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 14222
+        },
+        {
+          "operation": "Ruta QA finalizada consultable por ADMIN",
+          "result": "PASS",
+          "automated_ms": 2763
+        },
+        {
+          "operation": "Mapa base: teselas OSM 200 y renderización",
+          "result": "PASS",
+          "automated_ms": 3038
+        },
+        {
+          "operation": "Historial aprobado con recepción confirmada",
+          "result": "PASS",
+          "automated_ms": 171
+        }
+      ],
+      "finished": "2026-11-23T16:21:31.884Z"
+    },
+    {
+      "id": "R01",
+      "role": "repartidor",
+      "width": 1280,
+      "height": 900,
+      "purpose": "Filtros activas/historial y consulta del acuse v2",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "PASS",
+      "started": "2026-11-23T16:21:31.896Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 9830
+        },
+        {
+          "operation": "Filtro activas sin pendientes tras finalizar",
+          "result": "PASS",
+          "automated_ms": 1445
+        },
+        {
+          "operation": "Historial conserva ruta QA",
+          "result": "PASS",
+          "automated_ms": 340
+        },
+        {
+          "operation": "Ruta propia: v2 recibida y finalización visibles",
+          "result": "PASS",
+          "automated_ms": 1223
+        },
+        {
+          "operation": "Mapa base: teselas OSM 200 y renderización",
+          "result": "PASS",
+          "automated_ms": 3032
+        }
+      ],
+      "finished": "2026-11-23T16:21:48.010Z"
+    },
+    {
+      "id": "R02",
+      "role": "repartidor",
+      "width": 360,
+      "height": 800,
+      "purpose": "Tema oscuro, perfil, mapa y persistencia de sesión tras recarga",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "PASS",
+      "started": "2026-11-23T16:21:48.021Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 9114
+        },
+        {
+          "operation": "Filtro activas sin pendientes tras finalizar",
+          "result": "PASS",
+          "automated_ms": 1558
+        },
+        {
+          "operation": "Historial conserva ruta QA",
+          "result": "PASS",
+          "automated_ms": 187
+        },
+        {
+          "operation": "Tema oscuro y perfil móvil",
+          "result": "PASS",
+          "automated_ms": 579
+        },
+        {
+          "operation": "Ruta propia: v2 recibida y finalización visibles",
+          "result": "PASS",
+          "automated_ms": 1277
+        },
+        {
+          "operation": "Mapa base: teselas OSM 200 y renderización",
+          "result": "PASS",
+          "automated_ms": 3011
+        },
+        {
+          "operation": "Sesión persiste al recargar",
+          "result": "PASS",
+          "automated_ms": 2338
+        }
+      ],
+      "finished": "2026-11-23T16:22:06.235Z"
+    }
+  ],
+  "http": [
+    {
+      "session": "A03",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 5505
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 672
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 1267
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 1334
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 1357
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 1507
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 838
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 828
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "status": 200,
+      "roundtrip_ms": 651
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200,
+      "roundtrip_ms": 657
+    },
+    {
+      "session": "R01",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 1789
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 683
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 859
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 571
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 837
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "status": 200,
+      "roundtrip_ms": 691
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200,
+      "roundtrip_ms": 651
+    },
+    {
+      "session": "R02",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 1783
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 692
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 887
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 568
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 839
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "status": 200,
+      "roundtrip_ms": 753
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200,
+      "roundtrip_ms": 658
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/auth/me",
+      "status": 200,
+      "roundtrip_ms": 482
+    }
+  ],
+  "pageErrors": [],
+  "blockedMutations": [],
+  "tiles": [
+    {
+      "session": "A03",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69964.png"
+    },
+    {
+      "session": "A03",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2762.png"
+    },
+    {
+      "session": "A03",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2760.png"
+    },
+    {
+      "session": "A03",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2762.png"
+    },
+    {
+      "session": "A03",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69963.png"
+    },
+    {
+      "session": "A03",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38156/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38155/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38155/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38150/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38151/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38151/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38155/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38150/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38154/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38155/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4793/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4793/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4786/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38156/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38153/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38157/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38154/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4793/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4787/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4787/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38154/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4786/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38156/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38154/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38153/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38153/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38149/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38151/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38151/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4787/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38151/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38155/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38156/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4787/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38149/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38157/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38157/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38157/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38149/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38150/69965.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38149/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38150/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38157/69961.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2758.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38153/69962.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4786/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38149/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38150/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38152/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38153/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4787/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4786/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4793/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2759.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4786/2760.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2762.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38156/69964.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4792/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2761.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/17/38154/69963.png"
+    },
+    {
+      "session": "R01",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4793/2762.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19078/34982.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2758.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2761.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19074/34983.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19078/34983.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2762.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19078/34980.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19077/34981.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19076/34981.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19078/34981.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19076/34982.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19075/34981.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2762.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19075/34980.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2759.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2759.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2761.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19077/34980.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19075/34983.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2758.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19075/34982.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2759.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2762.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2758.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19074/34981.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2762.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2759.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19076/34983.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19076/34980.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19077/34983.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2760.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19074/34982.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19074/34980.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2760.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2758.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/16/19077/34982.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4789/2761.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4790/2761.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4791/2760.png"
+    },
+    {
+      "session": "R02",
+      "status": 200,
+      "host": "tile.openstreetmap.org",
+      "path": "/13/4788/2760.png"
+    }
+  ],
+  "finished": "2026-11-23T16:22:07.847Z",
+  "passed_sessions": 3,
+  "failed_sessions": 0,
+  "passed_checks": 16
+}

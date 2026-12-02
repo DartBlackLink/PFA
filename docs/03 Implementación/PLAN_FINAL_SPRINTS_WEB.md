@@ -18,3 +18,7 @@ Los expedientes S1–S3 se conservan como históricos. La asociación actual de 
 S4 conserva 15 SP como propuesta histórica del 13/11; no se atribuyen SP aceptados ni nuevas estimaciones a S5/S6. El responsable debe confirmar esa distribución en Jira. El avance técnico de funcionalidades no equivale a haber ejecutado ceremonias de seis sprints en un día.
 
 [Matriz criterio → prueba → evidencia](MATRIZ_FINAL_BACKLOG_WEB.md) · [Acciones externas](ACCIONES_EXTERNAS_Y_CIERRE_WEB.md)
+
+## Reconciliación observada — 20/11/2026
+
+La frase «solo sprints 1–3» describe el corte original del 14/11. En la consulta del 20/11, Jira registra seis sprints: S1 activo y S2–S6 futuros; S4–S6 sin fechas. Las claves y estimaciones suman 84 SP, 68 en Done y 16 En curso. No se formaliza aceptación docente ni cierre de sprints. La [adenda de Semana 16](../04%20Cierre/anexos/ADENDA_LINEA_BASE_V_1_0_0.md) conserva la diferencia con los siete sprints del Acta histórica sin rebaseline aprobada. Esta nota no cambia la tabla previa ni reasigna historias retrospectivamente.

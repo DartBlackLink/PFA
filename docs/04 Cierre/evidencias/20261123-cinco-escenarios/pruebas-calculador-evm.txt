@@ -1,0 +1,9 @@
+test_actual_mode_requires_documentary_references (test_calcular_evm.EVMTests.test_actual_mode_requires_documentary_references) ... ok
+test_empty_actual_register_is_not_zero_cost (test_calcular_evm.EVMTests.test_empty_actual_register_is_not_zero_cost) ... ok
+test_example_exact_formulas_and_period (test_calcular_evm.EVMTests.test_example_exact_formulas_and_period) ... ok
+test_zero_denominators_do_not_invent_ratios (test_calcular_evm.EVMTests.test_zero_denominators_do_not_invent_ratios) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.036s
+
+OK

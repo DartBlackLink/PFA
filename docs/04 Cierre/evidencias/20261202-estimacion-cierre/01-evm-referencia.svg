@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1100" height="650" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1100 650" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1100" height="650"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-650)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1100" height="650" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="607" style="font-family: Helvetica; font-size: 24px;fill: rgb(12%,19%,27%); stroke:none;" transform="translate(0,1214) scale(1,-1)">EVM con importes de referencia - BAC S/5 500</text>
+			<text x="35" y="575" style="font-family: Helvetica; font-size: 14px;fill: rgb(12%,19%,27%); stroke:none;" transform="translate(0,1150) scale(1,-1)">Ejercicio de cálculo preparado al 02/12/2026; no es un registro de desembolsos o aceptación.</text>
+			<path d="M 110,145 L 1010,145 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="141.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,282) scale(1,-1)">0</text>
+			<path d="M 110,205.833333 L 1010,205.833333 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="201.83333333333331" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,403) scale(1,-1)">1 000</text>
+			<path d="M 110,266.666667 L 1010,266.666667 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="262.66666666666663" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,525) scale(1,-1)">2 000</text>
+			<path d="M 110,327.5 L 1010,327.5 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="323.5" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,647) scale(1,-1)">3 000</text>
+			<path d="M 110,388.333333 L 1010,388.333333 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="384.3333333333333" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,768) scale(1,-1)">4 000</text>
+			<path d="M 110,449.166667 L 1010,449.166667 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="445.1666666666667" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,890) scale(1,-1)">5 000</text>
+			<path d="M 110,510 L 1010,510 Z" style="stroke: rgb(86%,89%,92%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="43" y="506.0" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,1012) scale(1,-1)">6 000</text>
+			<text x="81.0" y="118" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,236) scale(1,-1)">11-20</text>
+			<text x="306.0" y="118" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,236) scale(1,-1)">11-23</text>
+			<text x="981.0" y="118" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,236) scale(1,-1)">12-02</text>
+			<polyline points="110 379.2083, 335 412.6667, 1010 446.125" style="stroke: rgb(15%,41%,61%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<circle cx="110.0" cy="379.20833333333337" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,41%,61%); fill-rule: evenodd;"/>
+			<circle cx="335.0" cy="412.66666666666663" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,41%,61%); fill-rule: evenodd;"/>
+			<circle cx="1010.0" cy="446.125" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(15%,41%,61%); fill-rule: evenodd;"/>
+			<path d="M 115,543 L 141,543 Z" style="stroke: rgb(15%,41%,61%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="148" y="538" style="font-family: Helvetica; font-size: 13px;fill: rgb(15%,41%,61%); stroke:none;" transform="translate(0,1076) scale(1,-1)">PV de referencia</text>
+			<polyline points="110 362.4792, 335 395.9375, 1010 429.3958" style="stroke: rgb(13%,47%,40%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<circle cx="110.0" cy="362.47916666666663" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,47%,40%); fill-rule: evenodd;"/>
+			<circle cx="335.0" cy="395.9375" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,47%,40%); fill-rule: evenodd;"/>
+			<circle cx="1010.0" cy="429.3958333333333" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,47%,40%); fill-rule: evenodd;"/>
+			<path d="M 390,543 L 416,543 Z" style="stroke: rgb(13%,47%,40%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="423" y="538" style="font-family: Helvetica; font-size: 13px;fill: rgb(13%,47%,40%); stroke:none;" transform="translate(0,1076) scale(1,-1)">EV del ejemplo</text>
+			<polyline points="110 379.2083, 335 405.975, 1010 440.0417" style="stroke: rgb(65%,41%,13%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<circle cx="110.0" cy="379.20833333333337" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,41%,13%); fill-rule: evenodd;"/>
+			<circle cx="335.0" cy="405.97499999999997" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,41%,13%); fill-rule: evenodd;"/>
+			<circle cx="1010.0" cy="440.0416666666667" r="4" style="stroke: rgb(100%,100%,100%); stroke-linecap: butt; stroke-width: 1; fill: rgb(65%,41%,13%); fill-rule: evenodd;"/>
+			<path d="M 660,543 L 686,543 Z" style="stroke: rgb(65%,41%,13%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="693" y="538" style="font-family: Helvetica; font-size: 13px;fill: rgb(65%,41%,13%); stroke:none;" transform="translate(0,1076) scale(1,-1)">AC de cálculo</text>
+			<text x="43" y="520" style="font-family: Helvetica; font-size: 12px;fill: rgb(39%,45%,54%); stroke:none;" transform="translate(0,1040) scale(1,-1)">PEN</text>
+			<text x="35" y="72" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,19%,27%); stroke:none;" transform="translate(0,144) scale(1,-1)">Los tres cortes se modelaron al elaborar la estimación; no son partes contables históricos.</text>
+			<text x="35" y="43" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,19%,27%); stroke:none;" transform="translate(0,86) scale(1,-1)">AC ejecutado sin registro. EV del ejemplo no acredita aprobación monetaria de entregables.</text>
+		</g>
+	</g>
+</svg>

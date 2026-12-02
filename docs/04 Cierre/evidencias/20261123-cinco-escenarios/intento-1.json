@@ -1,0 +1,798 @@
+{
+  "started": "2026-11-23T16:06:09.722Z",
+  "timezone": "America/Lima",
+  "method": "Five sequential isolated Chromium contexts of the own public application",
+  "human_participants": 0,
+  "automated_sessions_requested": 5,
+  "sus_responses": 0,
+  "sus_score": null,
+  "csi": null,
+  "operational_writes_allowed": false,
+  "sessions": [
+    {
+      "id": "A01",
+      "role": "admin",
+      "width": 1440,
+      "height": 1000,
+      "purpose": "Flota: consulta, filtro y rechazo de capacidad negativa sin guardar",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "FAIL",
+      "started": "2026-11-23T16:06:10.361Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 18998
+        }
+      ],
+      "current_operation": "Abrir Flota y filtrar solo vehículo sintético",
+      "error_type": "TimeoutError",
+      "failed_operation": "Abrir Flota y filtrar solo vehículo sintético"
+    },
+    {
+      "id": "A02",
+      "role": "admin",
+      "width": 390,
+      "height": 844,
+      "purpose": "Pedido vacío y preferencias inválidas; solo validación sin guardar",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "FAIL",
+      "started": "2026-11-23T16:07:01.329Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 7099
+        },
+        {
+          "operation": "Pedido vacío bloqueado sin crear registros",
+          "result": "PASS",
+          "automated_ms": 2151
+        }
+      ],
+      "current_operation": "Buscar cliente QA y consultar preferencias guardadas",
+      "error_type": "TimeoutError",
+      "failed_operation": "Buscar cliente QA y consultar preferencias guardadas"
+    },
+    {
+      "id": "A03",
+      "role": "admin",
+      "width": 768,
+      "height": 1024,
+      "purpose": "Rutas: consulta de ruta QA finalizada, mapa e historial v2",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "FAIL",
+      "started": "2026-11-23T16:07:43.723Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 7901
+        }
+      ],
+      "current_operation": "Ruta QA finalizada consultable por ADMIN",
+      "error_type": "TimeoutError",
+      "failed_operation": "Ruta QA finalizada consultable por ADMIN"
+    },
+    {
+      "id": "R01",
+      "role": "repartidor",
+      "width": 1280,
+      "height": 900,
+      "purpose": "Filtros activas/historial y consulta del acuse v2",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "FAIL",
+      "started": "2026-11-23T16:08:24.766Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 8722
+        }
+      ],
+      "current_operation": "Filtro activas sin pendientes tras finalizar",
+      "error_type": "TimeoutError",
+      "failed_operation": "Filtro activas sin pendientes tras finalizar"
+    },
+    {
+      "id": "R02",
+      "role": "repartidor",
+      "width": 360,
+      "height": 800,
+      "purpose": "Tema oscuro, perfil, mapa y persistencia de sesión tras recarga",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "FAIL",
+      "started": "2026-11-23T16:09:05.100Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 7913
+        }
+      ],
+      "current_operation": "Filtro activas sin pendientes tras finalizar",
+      "error_type": "TimeoutError",
+      "failed_operation": "Filtro activas sin pendientes tras finalizar"
+    }
+  ],
+  "http": [
+    {
+      "session": "A01",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 8160
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 678
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 609
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 1316
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 1318
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 1317
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 1515
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/reports/summary",
+      "status": 200,
+      "roundtrip_ms": 663
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 579
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 577
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 664
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 649
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 841
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 566
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 565
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 654
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 648
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 833
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 567
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 573
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 661
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 649
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 839
+    },
+    {
+      "session": "A02",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 1766
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 571
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 576
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 668
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 665
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 840
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/reports/summary",
+      "status": 200,
+      "roundtrip_ms": 667
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/clients/",
+      "status": 200,
+      "roundtrip_ms": 881
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/clients/",
+      "status": 200,
+      "roundtrip_ms": 748
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 657
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 656
+    },
+    {
+      "session": "A02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 656
+    },
+    {
+      "session": "A03",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 1782
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 579
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 673
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 765
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 764
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 892
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 844
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 838
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "status": 200,
+      "roundtrip_ms": 715
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200,
+      "roundtrip_ms": 659
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 576
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 579
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 663
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 653
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 845
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 837
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 833
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "status": 200,
+      "roundtrip_ms": 655
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200,
+      "roundtrip_ms": 652
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 573
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 580
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 666
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 653
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 845
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 837
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 860
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/incidentes",
+      "status": 200,
+      "roundtrip_ms": 657
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13/revisions",
+      "status": 200,
+      "roundtrip_ms": 655
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 578
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 583
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 667
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 649
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 849
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 834
+    },
+    {
+      "session": "A03",
+      "method": "GET",
+      "path": "/api/v1/routes/16536b5a-2a51-4079-9b59-7b6fc861fc13",
+      "status": 200,
+      "roundtrip_ms": 839
+    },
+    {
+      "session": "R01",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 1771
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 694
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 892
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 574
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 653
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 836
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 564
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 659
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 838
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 565
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 660
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 843
+    },
+    {
+      "session": "R01",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 566
+    },
+    {
+      "session": "R02",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 1780
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 656
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 844
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 566
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 652
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 835
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 561
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 657
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 835
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 566
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 651
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 836
+    },
+    {
+      "session": "R02",
+      "method": "GET",
+      "path": "/api/v1/drivers/me",
+      "status": 200,
+      "roundtrip_ms": 565
+    }
+  ],
+  "pageErrors": [],
+  "blockedMutations": [],
+  "finished": "2026-11-23T16:09:46.295Z",
+  "passed_sessions": 0,
+  "failed_sessions": 5,
+  "passed_checks": 6
+}

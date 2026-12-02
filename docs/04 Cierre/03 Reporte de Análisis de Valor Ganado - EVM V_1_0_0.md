@@ -1,0 +1,58 @@
+[← Volver al README Principal](../../README.md)
+
+# Reporte de Análisis de Valor Ganado - EVM (Earned Value Analysis Report)
+
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 02/12/2026. **Revisión:** 1.1.0. **Zona horaria:** America/Lima.
+
+**BAC de referencia:** S/5 500,00. **Estado general:** evaluación metodológica con presupuesto estimado; no existe ejecución financiera acreditada.
+
+El modelo usa la estimación por paquetes del [anexo de costos](anexos/ESTIMACION_COSTOS_V_1_0_0.md). PV, EV y AC de la tabla permiten explicar el método con importes razonables para el alcance individual. **Los valores de AC no son gastos ejecutados y los EV no son importes aceptados por el docente.** El registro financiero real sigue separado. Los cortes comparativos se elaboraron el 02/12 y no son partes contables históricos.
+
+## 1. Métricas de Desempeño EVM
+
+El periodo actual compara el corte de referencia del 02/12 con el del 23/11. La fecha anterior identifica una columna del ejercicio; no acredita un avance monetario registrado ese día.
+
+| Métrica / Indicador | Periodo actual (ejemplo) | Acumulado actual (referencia 02/12) | Acumulado anterior (referencia 23/11) |
+|---|---:|---:|---:|
+| PV: valor planificado de referencia | S/ 550,00 | S/ 4 950,00 | S/ 4 400,00 |
+| EV: valor ganado del ejemplo | S/ 550,00 | S/ 4 675,00 | S/ 4 125,00 |
+| AC: importe de cálculo, no desembolso | S/ 560,00 | S/ 4 850,00 | S/ 4 290,00 |
+| SV = EV − PV | S/ 0,00 | S/ -275,00 | S/ -275,00 |
+| CV = EV − AC | S/ -10,00 | S/ -175,00 | S/ -165,00 |
+| SPI = EV / PV | 1,0000 | 0,9444 | 0,9375 |
+| CPI = EV / AC | 0,9821 | 0,9639 | 0,9615 |
+
+Periodo: PV=4 950−4 400=S/550; EV=4 675−4 125=S/550; AC=4 850−4 290=S/560. Los índices del periodo se recalculan con esas diferencias; no se restan índices acumulados. El SV del periodo es cero y el CV es −S/10 dentro del ejercicio.
+
+## 2. Porcentajes de Avance Acumulado (Respecto al BAC)
+
+- **Planificado (PV/BAC):** 4 950/5 500 = **90,00 %** del modelo.
+- **Ganado (EV/BAC):** 4 675/5 500 = **85,00 %** del modelo.
+- **Gastado (AC/BAC):** 4 850/5 500 = **88,18 %** del modelo; el rótulo proviene de la plantilla, no indica desembolso acreditado.
+
+No se confunden con cobertura, porcentaje de SP Done ni satisfacción. En un reporte financiero ejecutado, PV debe proceder de una baseline aprobada; EV de trabajo aceptado y valorado; AC de costos realmente incurridos.
+
+## 3. Análisis de Desviaciones
+
+**Cronograma del ejemplo:** SV=−S/275 y SPI=0,9444. El valor ganado está por debajo del plan de referencia. No significa 275 días ni determina la ruta crítica. La hipótesis de interpretación es que resta trabajo presupuestado por aceptar; no se declara que ese evento financiero haya ocurrido.
+
+**Costo del ejemplo:** CV=−S/175 y CPI=0,9639. Bajo estos valores, el recurso de cálculo supera al valor ganado. No se atribuye a retrabajo facturado o a un consumo de reserva sin soporte.
+
+**Causa raíz verificable en el proyecto:** falta de registro económico y de aceptación monetaria. La acción es capturar fuentes y sustituir las entradas; no ajustar retrospectivamente los índices para que se acerquen a uno.
+
+## 4. Estimaciones a la Conclusión (EAC)
+
+Se conserva precisión Decimal y se redondea solo al mostrar importes. Se aplican las tres fórmulas solicitadas por la consigna, que responden a hipótesis distintas.
+
+| Fórmula | Sustitución del ejercicio | EAC de referencia | Interpretación |
+|---|---|---:|---|
+| 1. EAC = BAC/CPI | 5 500 / (4 675/4 850) | **S/5 705,88** | Persiste la eficiencia de costos. |
+| 2. EAC = BAC/(CPI×SPI) | 5 500 / [(4 675/4 850)×(4 675/4 950)] | **S/6 041,52** | Eficiencia conjunta aplicada al presupuesto total del modelo. |
+| 3. EAC = AC + (BAC−EV)/(CPI×SPI) | 4 850 + 825 / [(4 675/4 850)×(4 675/4 950)] | **S/5 756,23** | Conserva el importe acumulado y proyecta la parte restante. |
+
+**EAC seleccionado para explicar el caso:** fórmula 3, S/5 756,23. Es útil porque evita recalcular lo ya acumulado y aplica la hipótesis de desempeño al saldo. Su diferencia frente al BAC no autoriza gastar reserva ni constituye un pronóstico contable verificado.
+
+**Reproducibilidad:** [entradas de referencia](evidencias/20261202-estimacion-cierre/evm-entradas-referencia.csv), [resultados exactos](evidencias/20261202-estimacion-cierre/evm-resultados-referencia.json) y [guía del calculador](anexos/GUIA_REGISTRO_EVM.md). Para una ejecución real se necesitan los [registros con soporte](anexos/DATOS_EVM_REALES.csv); un campo sin dato no se sustituye por cero.
+
+
+[Índice de cierre](README.md) · [Fuentes, alcance de las cifras e historial](anexos/METODOLOGIA_Y_FUENTES.md) · [Control de rúbrica](anexos/CONTROL_RUBRICA_SEMANA16.md).

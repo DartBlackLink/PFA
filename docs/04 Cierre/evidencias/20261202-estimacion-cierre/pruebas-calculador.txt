@@ -1,0 +1,11 @@
+test_actual_mode_requires_documentary_references (test_calcular_evm.EVMTests.test_actual_mode_requires_documentary_references) ... ok
+test_empty_actual_register_is_not_zero_cost (test_calcular_evm.EVMTests.test_empty_actual_register_is_not_zero_cost) ... ok
+test_estimated_budget_and_reserve_do_not_double_count (test_calcular_evm.EVMTests.test_estimated_budget_and_reserve_do_not_double_count) ... ok
+test_estimated_mode_is_not_reported_as_actual_cost (test_calcular_evm.EVMTests.test_estimated_mode_is_not_reported_as_actual_cost) ... ok
+test_example_exact_formulas_and_period (test_calcular_evm.EVMTests.test_example_exact_formulas_and_period) ... ok
+test_zero_denominators_do_not_invent_ratios (test_calcular_evm.EVMTests.test_zero_denominators_do_not_invent_ratios) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.054s
+
+OK

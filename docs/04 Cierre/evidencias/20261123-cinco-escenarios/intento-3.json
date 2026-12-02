@@ -1,0 +1,106 @@
+{
+  "started": "2026-11-23T16:15:04.852Z",
+  "timezone": "America/Lima",
+  "source_sha256": "c0f5aaa58498c9bb6b27b4891c6784313ddfbaa18105d67a4a96acd1db94988e",
+  "method": "Isolated Chromium contexts of the own public application; scenarios may be selected by --only",
+  "human_participants": 0,
+  "automated_sessions_requested": 1,
+  "sus_responses": 0,
+  "sus_score": null,
+  "csi": null,
+  "operational_writes_allowed": false,
+  "sessions": [
+    {
+      "id": "A01",
+      "role": "admin",
+      "width": 1440,
+      "height": 1000,
+      "purpose": "Flota: consulta, filtro y rechazo de capacidad negativa sin guardar",
+      "kind": "AUTOMATED_NOT_HUMAN",
+      "status": "PASS",
+      "started": "2026-11-23T16:15:04.991Z",
+      "checks": [
+        {
+          "operation": "Login y rol esperado",
+          "result": "PASS",
+          "automated_ms": 13090
+        },
+        {
+          "operation": "Abrir Flota y filtrar solo vehículo sintético",
+          "result": "PASS",
+          "automated_ms": 2115
+        },
+        {
+          "operation": "Capacidad negativa rechazada sin escritura",
+          "result": "PASS",
+          "automated_ms": 1888
+        }
+      ],
+      "finished": "2026-11-23T16:15:22.294Z"
+    }
+  ],
+  "http": [
+    {
+      "session": "A01",
+      "method": "POST",
+      "path": "/api/v1/auth/login",
+      "status": 200,
+      "roundtrip_ms": 4735
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/orders/",
+      "status": 200,
+      "roundtrip_ms": 631
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 1195
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/vehicles/",
+      "status": 200,
+      "roundtrip_ms": 571
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/drivers/",
+      "status": 200,
+      "roundtrip_ms": 1411
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/operations/notifications",
+      "status": 200,
+      "roundtrip_ms": 1408
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/routes/",
+      "status": 200,
+      "roundtrip_ms": 1486
+    },
+    {
+      "session": "A01",
+      "method": "GET",
+      "path": "/api/v1/reports/summary",
+      "status": 200,
+      "roundtrip_ms": 693
+    }
+  ],
+  "pageErrors": [],
+  "blockedMutations": [],
+  "finished": "2026-11-23T16:15:23.033Z",
+  "passed_sessions": 1,
+  "failed_sessions": 0,
+  "passed_checks": 3
+}

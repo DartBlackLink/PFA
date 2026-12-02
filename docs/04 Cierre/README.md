@@ -1,0 +1,30 @@
+# Cierre de EcoLogística Huancayo — Semana 16
+
+**Revisión documental:** 1.1.0, 02/12/2026. **Responsable único:** Jordy Steve Chancasanampa Torres. Se mantiene la estructura oficial y se mejora el presupuesto, la redacción y la trazabilidad de ambos documentos de consigna.
+
+## Siete reportes requeridos
+
+1. [01 Reporte de Estado V_1_0_0](01%20Reporte%20de%20Estado%20V_1_0_0.md)
+2. [02 Reporte de Variación V_1_0_0](02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md)
+3. [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0](03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md)
+4. [04 Tableros de Control - Híbridos V_1_0_0](04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md)
+5. [05 Radiadores de Información V_1_0_0](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)
+6. [06 Reporte Final del Proyecto V_1_0_0](06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md)
+7. [07 Reporte Final de Lecciones Aprendidas V_1_0_0](07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)
+
+## Base económica de la revisión
+
+La [estimación individual](anexos/ESTIMACION_COSTOS_V_1_0_0.md) valora 268 h a S/20/h y S/140 de provisión directa: BAC de referencia S/5 500; reserva de gestión S/550 fuera del BAC. Son costos estimados, no desembolsos registrados. El ejemplo EVM aplica ese orden de magnitud y conserva los datos reales en un registro separado. La estimación no sustituye retroactivamente el Acta profesional original.
+
+## Cómo leer las evidencias
+
+- **Ejecutado:** campañas, respuestas HTTP, estados de base, capturas y registros Jira, cada uno con fecha y entorno.
+- **Estimado:** esfuerzo, tarifa, provisión, soporte y ciclo de vida; son supuestos explícitos de planificación.
+- **Ejemplo de cálculo:** importes del EVM y CSI ilustrativo 81,25; no gastos pagados ni opinión obtenida mediante encuesta.
+- **Posterior:** video, exposición y aceptación formal; se documentan cuando ocurran.
+
+Las fuentes históricas y las evidencias anteriores se conservan intactas. La revisión no modifica la app, datos o Jira. No se publica automáticamente en GitHub.
+
+[Control de rúbrica](anexos/CONTROL_RUBRICA_SEMANA16.md) · [Metodología](anexos/METODOLOGIA_Y_FUENTES.md) · [Historial](anexos/HISTORIAL_REVISIONES.md) · [Matriz de ambas consignas](anexos/MATRIZ_CONSIGNA_SEMANA16.md) · [Acciones de cierre](anexos/PENDIENTES_PARA_CIERRE.md).
+
+[← Volver al README Principal](../../README.md).

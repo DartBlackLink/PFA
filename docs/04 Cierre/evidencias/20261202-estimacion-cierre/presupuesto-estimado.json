@@ -1,0 +1,14 @@
+{
+  "fecha_elaboracion": "2026-12-02",
+  "alcance": "Proyecto individual, alcance web ADMIN y REPARTIDOR y preparación de entrega",
+  "horas_estimadas": 268,
+  "tarifa_referencial_PEN_h": "20.00",
+  "valoracion_esfuerzo_PEN": "5360.00",
+  "provision_costos_directos_PEN": "140.00",
+  "BAC_referencial_PEN": "5500.00",
+  "reserva_gestion_fuera_BAC_PEN": "550.00",
+  "envolvente_referencial_PEN": "6050.00",
+  "gasto_real_acreditado": null,
+  "naturaleza": "Estimación de planificación preparada al cierre; no línea base retroactivamente aprobada ni gasto desembolsado",
+  "cotizacion_de_proveedor": false
+}

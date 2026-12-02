@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1080" height="660" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1080 660" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1080" height="660"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-660)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1080" height="660" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="621" style="font-family: ClosureBold; font-size: 23px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Tendencia de EVM: ejemplo de cálculo</text>
+			<text x="35" y="592" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1184) scale(1,-1)">SIMULACIÓN ACADÉMICA. PV/EV/AC son supuestos; no gastos ni valor aceptado reales.</text>
+			<text x="35" y="23" style="font-family: ClosureArial; font-size: 11px;fill: rgb(69%,17%,21%); stroke:none;" transform="translate(0,46) scale(1,-1)">SIMULACIÓN / no ejecución financiera real · EcoLogística Huancayo · corte 20/11/2026</text>
+			<path d="M 95,110 L 1010,110 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="106.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,212) scale(1,-1)">0.0</text>
+			<path d="M 95,181.666667 L 1010,181.666667 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="177.66666666666669" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,355) scale(1,-1)">83.33</text>
+			<path d="M 95,253.333333 L 1010,253.333333 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="249.33333333333334" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,498) scale(1,-1)">166.67</text>
+			<path d="M 95,325 L 1010,325 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="321.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,642) scale(1,-1)">250.0</text>
+			<path d="M 95,396.666667 L 1010,396.666667 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="392.6666666666667" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,785) scale(1,-1)">333.33</text>
+			<path d="M 95,468.333333 L 1010,468.333333 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="464.3333333333333" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,928) scale(1,-1)">416.67</text>
+			<path d="M 95,540 L 1010,540 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="536.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1072) scale(1,-1)">500.0</text>
+			<path d="M 95,110 L 95,540 Z" style="stroke: rgb(41%,46%,53%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 95,110 L 1010,110 Z" style="stroke: rgb(41%,46%,53%); stroke-linecap: butt; stroke-width: 1;"/>
+			<polyline points="95 368, 827 454, 1010 497" style="stroke: rgb(12%,38%,67%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="95 350.8, 827 432.5, 1010 475.5" style="stroke: rgb(12%,50%,40%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<polyline points="95 355.1, 827 445.4, 1010 488.4" style="stroke: rgb(69%,17%,21%); stroke-linecap: butt; stroke-width: 3; fill: None; fill-rule: evenodd;"/>
+			<text x="63.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">11-10</text>
+			<text x="795.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">11-18</text>
+			<text x="978.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">11-20</text>
+			<path d="M 100,566 L 125,566 Z" style="stroke: rgb(12%,38%,67%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="132" y="562" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,38%,67%); stroke:none;" transform="translate(0,1124) scale(1,-1)">PV simulado</text>
+			<path d="M 235.4,566 L 260.4,566 Z" style="stroke: rgb(12%,50%,40%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="267.4" y="562" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,50%,40%); stroke:none;" transform="translate(0,1124) scale(1,-1)">EV simulado</text>
+			<path d="M 370.8,566 L 395.8,566 Z" style="stroke: rgb(69%,17%,21%); stroke-linecap: butt; stroke-width: 3;"/>
+			<text x="402.8" y="562" style="font-family: ClosureArial; font-size: 11px;fill: rgb(69%,17%,21%); stroke:none;" transform="translate(0,1124) scale(1,-1)">AC simulado</text>
+			<text x="95" y="60" style="font-family: ClosureArial; font-size: 12px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,120) scale(1,-1)">Eje vertical: miles de soles del escenario. No convertir SP de Jira en moneda.</text>
+		</g>
+	</g>
+</svg>

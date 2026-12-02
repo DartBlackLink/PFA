@@ -1,0 +1,6 @@
+escenario,rol,ancho_px,alto_px,estado,controles_aprobados,participantes_humanos,fuente
+A01,admin,1440,1000,PASS,3,0,correccion-a01
+A02,admin,390,844,PASS,4,0,intento2
+A03,admin,768,1024,PASS,4,0,mapas-verificados
+R01,repartidor,1280,900,PASS,5,0,mapas-verificados
+R02,repartidor,360,800,PASS,7,0,mapas-verificados

@@ -1,0 +1,43 @@
+{
+  "fecha_corte": "2026-11-20",
+  "zona_horaria": "America/Lima",
+  "captura": "Atlassian MCP, solo lectura; claves EHAPP-8 a EHAPP-24",
+  "campo_sp": "customfield_10039",
+  "epicas_y_registro_administrativo_excluidos": true,
+  "elementos": 17,
+  "historias_funcionales": 12,
+  "habilitadores": 5,
+  "estados": {
+    "finalizada": 13,
+    "en_curso": 4,
+    "por_hacer": 0
+  },
+  "sp": {
+    "total": 84,
+    "finalizados": 68,
+    "en_curso": 16
+  },
+  "porcentaje_sp_finalizados": "80.95238095238095238095238095",
+  "previo_20261118": {
+    "fecha": "2026-11-18",
+    "por_hacer": 0,
+    "en_curso": 12,
+    "finalizadas": 5,
+    "total_elementos": 17,
+    "alcance_sp": 84,
+    "finalizados_sp": 19,
+    "restantes_sp": 65,
+    "sin_estimacion": 0
+  },
+  "serie_inicio": "2026-09-27",
+  "serie_fin": "2026-11-20",
+  "numero_dias": 55,
+  "historial_completo_17_issues": true,
+  "metodo": "Reproducción de transiciones y cambios de Story Points desde creación; corte diario en America/Lima; último día solo eventos disponibles en la exportación. No usa solo resolutiondate, para respetar reaperturas.",
+  "limites": [
+    "Estado Done registrado no certifica aceptación docente, factibilidad de todos los escenarios ni EVM monetario.",
+    "La historia contiene actualizaciones administrativas tardías; las curvas no miden horas efectivas ni productividad diaria.",
+    "Sin fechas de Sprint 4-6 no se dibuja una línea ideal aprobada ni se calcula una velocidad de sprint ficticia.",
+    "Jira mantiene Sprint 1 active y Sprints 2-6 future aunque varias historias estén finalizadas. No se cambiaron esos estados."
+  ]
+}

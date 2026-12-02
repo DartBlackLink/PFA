@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1080" height="660" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1080 660" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1080" height="660"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-660)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1080" height="660" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="621" style="font-family: ClosureBold; font-size: 23px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Kanban reconstruido del corte real</text>
+			<text x="35" y="592" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1184) scale(1,-1)">Diagrama propio desde API Jira; no es una captura de pantalla nativa ni un sprint cerrado.</text>
+			<text x="35" y="23" style="font-family: ClosureArial; font-size: 11px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,46) scale(1,-1)">REAL / datos exportados de Jira · EcoLogística Huancayo · corte 20/11/2026</text>
+			<rect x="35" y="70" width="330" height="490" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="35" y="520" width="330" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,38%,67%); fill-rule: evenodd;"/>
+			<text x="47" y="534" style="font-family: ClosureBold; font-size: 16px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1068) scale(1,-1)">Por hacer: 0</text>
+			<text x="50" y="478" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,956) scale(1,-1)">Sin elementos en este corte</text>
+			<rect x="385" y="70" width="330" height="490" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="385" y="520" width="330" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(71%,47%,8%); fill-rule: evenodd;"/>
+			<text x="397" y="534" style="font-family: ClosureBold; font-size: 16px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1068) scale(1,-1)">En curso: 4</text>
+			<text x="397" y="495" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,990) scale(1,-1)">EHAPP-18 · EN-004 · 5 SP</text>
+			<text x="397" y="465" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,930) scale(1,-1)">EHAPP-22 · EN-005 · 3 SP</text>
+			<text x="397" y="435" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,870) scale(1,-1)">EHAPP-23 · US-011 · 3 SP</text>
+			<text x="397" y="405" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,810) scale(1,-1)">EHAPP-24 · US-012 · 5 SP</text>
+			<rect x="735" y="70" width="330" height="490" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,97%,98%); fill-rule: evenodd;"/>
+			<rect x="735" y="520" width="330" height="40" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,50%,40%); fill-rule: evenodd;"/>
+			<text x="747" y="534" style="font-family: ClosureBold; font-size: 16px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,1068) scale(1,-1)">Finalizada: 13</text>
+			<text x="747" y="495" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,990) scale(1,-1)">EHAPP-8 · EN-001 · 3 SP</text>
+			<text x="747" y="465" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,930) scale(1,-1)">EHAPP-9 · US-001 · 3 SP</text>
+			<text x="747" y="435" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,870) scale(1,-1)">EHAPP-10 · US-002 · 5 SP</text>
+			<text x="747" y="405" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,810) scale(1,-1)">EHAPP-11 · US-003 · 3 SP</text>
+			<text x="747" y="375" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,750) scale(1,-1)">EHAPP-12 · US-004 · 5 SP</text>
+			<text x="747" y="345" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,690) scale(1,-1)">EHAPP-13 · US-005 · 13 SP</text>
+			<text x="747" y="315" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,630) scale(1,-1)">EHAPP-14 · EN-002 · 5 SP</text>
+			<text x="747" y="285" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,570) scale(1,-1)">EHAPP-15 · US-006 · 5 SP</text>
+			<text x="747" y="255" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,510) scale(1,-1)">EHAPP-16 · US-007 · 5 SP</text>
+			<text x="747" y="225" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,450) scale(1,-1)">EHAPP-17 · EN-003 · 5 SP</text>
+			<text x="747" y="195" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,390) scale(1,-1)">EHAPP-19 · US-008 · 5 SP</text>
+			<text x="747" y="165" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,330) scale(1,-1)">EHAPP-20 · US-010 · 3 SP</text>
+			<text x="747" y="135" style="font-family: ClosureArial; font-size: 11px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,270) scale(1,-1)">EHAPP-21 · US-009 · 8 SP</text>
+			<text x="35" y="45" style="font-family: ClosureArial; font-size: 12px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,90) scale(1,-1)">Concentración pendiente: EHAPP-18, EHAPP-22, EHAPP-23 y EHAPP-24 (Sprint 6).</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "fecha": "2026-11-23",
+  "comando": "python -m unittest -v test_calcular_evm",
+  "pruebas_aprobadas": 4,
+  "exit_code": 0,
+  "alcance": "Calculador documental; no es cobertura del backend",
+  "datos_prueba": "Escenario sintético explícito y casos de ausencia/denominador cero"
+}

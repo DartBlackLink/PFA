@@ -51,7 +51,7 @@ No se incorpora una firma ni fecha de aceptación ficticia. Primero corresponde 
 
 ## Fuentes y evidencias
 
-Guías de clase «Documentación de reporte híbrido — Proyecto To-Do list» y «Documentación de cierre de proyecto To-Do list», presentación «TP_2 19 Documentos de control y cierre proyecto», y lecturas 21/22, recibidas en Semana14. Se usan sus categorías, no sus cifras ilustrativas. Las rutas y huellas de las fuentes quedan en el registro privado de auditoría, sin publicar el cronograma con datos personales de otros alumnos.
+Guías de clase «Documentación de reporte híbrido — Proyecto To-Do list» y «Documentación de cierre de proyecto To-Do list», presentación «TP_2 19 Documentos de control y cierre proyecto», y lecturas 21/22, recibidas en Semana 14. Se usan sus categorías, no sus cifras ilustrativas. Las rutas y huellas de las fuentes quedan en el registro privado de auditoría, sin publicar el cronograma con datos personales de otros alumnos.
 
 Evidencia propia: [resultados del 14/11](../evidencias/20261114-desarrollo-integral/RESULTADOS.md), [resultados del 17/11](../evidencias/20261117-verificacion-final/RESULTADOS.md), [control híbrido](10%20Control%20h%C3%ADbrido%20V_1_0_0.md) y [control de requisitos](CONTROL_SEMANA14.md). Los videos suministrados no se presentan como visualizados o transcritos en esta auditoría documental.
 
@@ -71,3 +71,9 @@ Consulte [resultados](../evidencias/20261118-semana14/RESULTADOS.md), [rendimien
 ## Estado documental consolidado — 19/11/2026
 
 La URL pública y la persistencia por roles ya se comprobaron en Wasmer y Neon; [resultado y límites](../evidencias/20261119-despliegue-publico/RESULTADOS.md). Esta evidencia actualiza el estado de publicación, sin alterar las cifras locales de rendimiento/cobertura, los costos no acreditados o el calendario no confirmado. SUS real, Actions/CD automático y aceptación permanecen abiertos en las [acciones de cierre](ACCIONES_PARA_CERRAR_SPRINT4.md).
+
+## Continuidad a Semana 16 — 20/11/2026
+
+Los informes globales continúan en [docs/04 Cierre](../../04%20Cierre/README.md), especialmente los reportes 06 y 07, con ocho categorías de aprendizaje y una transición que distingue evidencia técnica de aceptación formal. Se incorporan los runs CI/Pruebas aprobados del 20/11 y el estado de Jira de ese corte; la publicación Wasmer fue manual. Las fuentes económicas, encuestas y actas requieren sus propios soportes.
+
+**Actualización del 02/12/2026:** por solicitud del responsable se retiraron de PFA los guiones y controles de la carpeta de video. Se conserva una copia fuera del repositorio. El video sigue como actividad posterior y no se declara entregado.

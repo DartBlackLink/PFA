@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1080" height="660" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1080 660" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1080" height="660"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-660)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="1080" height="660" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="35" y="621" style="font-family: ClosureBold; font-size: 23px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,1242) scale(1,-1)">Mood Chart individual: sin puntuaciones</text>
+			<text x="35" y="592" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1184) scale(1,-1)">Jordy es el único integrante. No se proporcionaron valoraciones de ánimo.</text>
+			<text x="35" y="23" style="font-family: ClosureArial; font-size: 11px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,46) scale(1,-1)">SIN DATOS / instrumento individual · EcoLogística Huancayo · corte 20/11/2026</text>
+			<path d="M 95,110 L 1010,110 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="106.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,212) scale(1,-1)">0.0</text>
+			<path d="M 95,196 L 1010,196 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="192.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,384) scale(1,-1)">1.0</text>
+			<path d="M 95,282 L 1010,282 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="278.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,556) scale(1,-1)">2.0</text>
+			<path d="M 95,368 L 1010,368 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="364.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,728) scale(1,-1)">3.0</text>
+			<path d="M 95,454 L 1010,454 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="450.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,900) scale(1,-1)">4.0</text>
+			<path d="M 95,540 L 1010,540 Z" style="stroke: rgb(90%,93%,96%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32" y="536.0" style="font-family: ClosureArial; font-size: 10px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,1072) scale(1,-1)">5.0</text>
+			<path d="M 95,110 L 95,540 Z" style="stroke: rgb(41%,46%,53%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 95,110 L 1010,110 Z" style="stroke: rgb(41%,46%,53%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="70.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">Sprint 1</text>
+			<text x="60.0" y="320" style="font-family: ClosureArial; font-size: 13px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,640) scale(1,-1)">Sin registro</text>
+			<text x="375.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">Sprint 2</text>
+			<text x="365.0" y="320" style="font-family: ClosureArial; font-size: 13px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,640) scale(1,-1)">Sin registro</text>
+			<text x="680.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">Sprint 3</text>
+			<text x="670.0" y="320" style="font-family: ClosureArial; font-size: 13px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,640) scale(1,-1)">Sin registro</text>
+			<text x="985.0" y="85" style="font-family: ClosureArial; font-size: 12px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,170) scale(1,-1)">Actual</text>
+			<text x="975.0" y="320" style="font-family: ClosureArial; font-size: 13px;fill: rgb(41%,46%,53%); stroke:none;" transform="translate(0,640) scale(1,-1)">Sin registro</text>
+			<text x="95" y="60" style="font-family: ClosureArial; font-size: 12px;fill: rgb(12%,20%,30%); stroke:none;" transform="translate(0,120) scale(1,-1)">No hay línea ni caritas porque no se puede inferir ánimo de errores, commits o tests.</text>
+		</g>
+	</g>
+</svg>

@@ -87,3 +87,7 @@ Consulte [resultados](../evidencias/20261118-semana14/RESULTADOS.md), [rendimien
 ## Estado documental consolidado — 19/11/2026
 
 La URL pública y la persistencia por roles ya se comprobaron en Wasmer y Neon; [resultado y límites](../evidencias/20261119-despliegue-publico/RESULTADOS.md). Esta evidencia actualiza el estado de publicación, sin alterar las cifras locales de rendimiento/cobertura, los costos no acreditados o el calendario no confirmado. SUS real, Actions/CD automático y aceptación permanecen abiertos en las [acciones de cierre](ACCIONES_PARA_CERRAR_SPRINT4.md).
+
+## Continuidad a Semana 16 — 20/11/2026
+
+El contenido anterior conserva sus cortes y límites. La ampliación se organiza en los [siete reportes de cierre](../../04%20Cierre/README.md), con los nombres exigidos por la consigna. En la exportación del 20/11, Jira registra seis sprints, 13 de 17 elementos Done y 68/84 SP. CI y pruebas remotas aprobaron; SUS, CD Wasmer y ejecución financiera siguen separados. El EVM utiliza importes de referencia, no registros contables. Véanse [reconciliación](../../04%20Cierre/anexos/ADENDA_LINEA_BASE_V_1_0_0.md) y [fuentes/método](../../04%20Cierre/anexos/METODOLOGIA_Y_FUENTES.md). No se declara un sprint cerrado por esta actualización.
