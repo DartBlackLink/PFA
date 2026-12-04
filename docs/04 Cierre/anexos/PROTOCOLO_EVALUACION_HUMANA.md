@@ -4,7 +4,7 @@
 
 ## Qué se medirá y qué no
 
-Los radiadores de Semana 16 muestran el avance del proyecto y el ánimo del responsable. No requieren inventar cinco miembros: EcoLogística es individual. La rúbrica visual sí solicita satisfacción y, para el gráfico propuesto, una dimensión CSI. No fija por sí sola una muestra de cinco personas para los radiadores. La muestra mínima de cinco corresponde al SUS solicitado en Semana 14; ese compromiso se conserva separado.
+Los radiadores muestran el avance del proyecto y el ánimo del responsable único. La satisfacción del usuario se mide por separado mediante respuestas reales; no se infiere de esos radiadores. Para el estudio SUS previsto se requieren al menos cinco participantes; CSI mantiene su definición propuesta y debe declarar el tamaño real de la muestra.
 
 Las cinco sesiones del robot comprueban funciones. No observan comprensión, confianza, frustración ni satisfacción de personas. No se convierten en respuestas SUS, CSI o ánimo. Se conserva como único ánimo recibido el 5/5 de Jordy del 20/11; no se rellena el pasado.
 

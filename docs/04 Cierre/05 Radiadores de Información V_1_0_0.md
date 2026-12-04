@@ -2,7 +2,7 @@
 
 # Radiadores de Información (Information Radiators)
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Corte de seguimiento:** 03/12/2026. **Edición documental:** 04/12/2026. **Revisión:** 1.4.0. **Zona horaria:** America/Lima.
 
 **Marco ágil utilizado:** Scrum adaptado a un proyecto individual. Se representa al responsable único y el backlog registrado; no se añade un equipo de cinco personas. El historial de Jira y las capturas conservan sus fechas.
 
@@ -12,15 +12,15 @@
 
 ## 1. Burndown Chart (Trabajo Restante)
 
-![Trabajo restante registrado y referencia de planificación](evidencias/graficos/02-burndown-real-referencia.png)
+![Trabajo restante registrado hasta el corte del 20/11](evidencias/graficos/02-burndown-real-referencia.png)
 
-**Análisis de velocidad y tasa de finalización:** quedan 16 SP fuera de Done sobre 84 estimados en el corte del 20/11. La curva se reconstruyó con transiciones, incluidas reaperturas. La diagonal es una referencia didáctica hacia el hito del 04/12; no una línea ideal aprobada del Sprint 4. No se calcula velocidad de sprints no cerrados ni se completan días futuros con cierres supuestos.
+**Análisis de velocidad y tasa de finalización:** quedan 16 SP fuera de Done sobre 84 estimados en el corte del 20/11. La curva se reconstruyó con transiciones, incluidas reaperturas. El gráfico presenta únicamente la serie observada y termina en la fecha de su corte. No se añade una fecha objetivo ajena al calendario del proyecto ni una línea ideal sin aprobación. No se calcula velocidad de sprints no cerrados ni se completan días futuros con cierres supuestos.
 
 ## 2. Burnup Chart (Trabajo Completado y Cambios de Alcance)
 
 ![Alcance y trabajo registrado como Done](evidencias/graficos/01-burnup-real.png)
 
-**Análisis de alcance vs. trabajo aceptado:** el registro muestra 68/84 SP Done, 80,95238095 %. Es avance administrativo del backlog; no aceptación docente ni valor ganado monetario. Las estimaciones se aplican según la fecha de su cambio, evitando imponer el alcance actual a todo el pasado. Las evidencias de ejecución se consultan separadamente.
+**Análisis de alcance vs. trabajo aceptado:** el registro muestra 68/84 SP Done, 80,95238095 %. Es avance administrativo del backlog; no recepción formal del producto ni valor ganado monetario. Las estimaciones se aplican según la fecha de su cambio, evitando imponer el alcance actual a todo el pasado. Las evidencias de ejecución se consultan separadamente.
 
 **Lectura conjunta:** Burndown responde cuánto falta; Burnup, cuánto se completó y si cambió el alcance. Sus 16 SP restantes y 68 SP Done suman los 84 SP del corte. Esa coherencia no convierte el porcentaje administrativo en aceptación del producto.
 
@@ -49,7 +49,7 @@
 
 ![Comparación entre el corte conservado y la consulta Jira del 03/12](evidencias/graficos/11-comparacion-jira-20261203.png)
 
-La consulta actual conserva Sprint 1 active y Sprints 2–6 future. Una incidencia Finalizada y un sprint cerrado son hechos distintos. Fuente: [consulta de los 17 elementos en Jira](https://ecologistica.atlassian.net/issues/?jql=project%20%3D%20EHAPP%20AND%20key%20%3E%3D%20EHAPP-8%20AND%20key%20%3C%3D%20EHAPP-24%20ORDER%20BY%20key). El porcentaje de puntos usa 76/84; el de elementos, 15/17. Ninguno es costo ni aprobación académica.
+La consulta actual conserva Sprint 1 active y Sprints 2–6 future. Una incidencia Finalizada y un sprint cerrado son hechos distintos. Fuente: [consulta de los 17 elementos en Jira](https://ecologistica.atlassian.net/issues/?jql=project%20%3D%20EHAPP%20AND%20key%20%3E%3D%20EHAPP-8%20AND%20key%20%3C%3D%20EHAPP-24%20ORDER%20BY%20key). El porcentaje de puntos usa 76/84; el de elementos, 15/17. Ninguno equivale a costo ejecutado ni recepción formal de la entrega.
 
 ## 4. Mood Chart (Estado de Ánimo del Equipo)
 

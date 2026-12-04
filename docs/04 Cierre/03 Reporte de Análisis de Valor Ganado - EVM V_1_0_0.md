@@ -2,11 +2,11 @@
 
 # Reporte de Análisis de Valor Ganado - EVM (Earned Value Analysis Report)
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Corte de seguimiento:** 03/12/2026. **Edición documental:** 04/12/2026. **Revisión:** 1.4.0. **Zona horaria:** America/Lima.
 
-**BAC de referencia:** S/5 500,00. **Estado general:** evaluación metodológica con presupuesto estimado; no existe ejecución financiera acreditada.
+**BAC de referencia:** S/5 500,00. **Estado general:** análisis con presupuesto estimado; no existe ejecución financiera acreditada.
 
-El modelo usa la estimación por paquetes del [anexo de costos](anexos/ESTIMACION_COSTOS_V_1_0_0.md). PV, EV y AC de la tabla permiten explicar el método con importes razonables para el alcance individual. **Los valores de AC no son gastos ejecutados y los EV no son importes aceptados por el docente.** El registro financiero real sigue separado. Los cortes comparativos se elaboraron el 02/12 y no son partes contables históricos.
+El modelo usa la estimación por paquetes del [anexo de costos](anexos/ESTIMACION_COSTOS_V_1_0_0.md). PV, EV y AC de la tabla permiten explicar el método con importes razonables para el alcance individual. **Los valores de AC no son gastos ejecutados y los EV no acreditan trabajo monetariamente aceptado.** El registro financiero real sigue separado. Los cortes comparativos se elaboraron el 02/12 y no son partes contables históricos.
 
 **Conceptos en términos simples:** BAC es la base presupuestada del alcance; PV, cuánto valor se esperaba completar hasta el corte; EV, el valor presupuestado del trabajo terminado y aceptado; AC, lo que costó ejecutarlo. Aquí se usan importes de referencia para enseñar el método: no se convierte el avance de Jira ni la cobertura de pruebas en dinero.
 
@@ -50,7 +50,7 @@ No se confunden con cobertura, porcentaje de SP Done ni satisfacción. En un rep
 
 ## 4. Estimaciones a la Conclusión (EAC)
 
-Se conserva precisión Decimal y se redondea solo al mostrar importes. Se aplican las tres fórmulas solicitadas por la consigna, que responden a hipótesis distintas.
+Se conserva precisión Decimal y se redondea solo al mostrar importes. Se aplican tres fórmulas de proyección de costo, que responden a hipótesis distintas.
 
 | Fórmula | Sustitución del ejercicio | EAC de referencia | Interpretación |
 |---|---|---:|---|

@@ -1,6 +1,6 @@
 # Adenda de reconciliación de la línea base
 
-**Proyecto:** EcoLogística Huancayo. **Versión:** 1.0.0. **Fecha:** 20/11/2026. **Naturaleza:** actualización de trazabilidad; no autorización de rebaseline, gastos, cierre de sprints o aceptación docente.
+**Proyecto:** EcoLogística Huancayo. **Versión:** 1.0.0. **Fecha:** 20/11/2026. **Naturaleza:** actualización de trazabilidad; no autorización de rebaseline, gastos, cierre de sprints o recepción de entregables.
 
 | Artefacto previo | Diferencia observada | Tratamiento aplicado sin borrar historial |
 |---|---|---|

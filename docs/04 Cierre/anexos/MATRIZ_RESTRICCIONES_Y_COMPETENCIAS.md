@@ -44,9 +44,9 @@
 
 | Competencia | Aplicación y evidencia | Qué sigue requiriendo actuación real |
 |---|---|---|
-| Aprendizaje experiencial y colaborativo | Lecciones de red, persistencia, Wasmer y sincronización de pruebas; observaciones docentes incorporadas. | El responsable trabaja individualmente. No se crean compañeros o coevaluaciones que no ocurrieron. |
+| Aprendizaje experiencial y colaborativo | Lecciones de red, persistencia, Wasmer y sincronización de pruebas; mejoras de trazabilidad y criterios incorporadas. | El responsable trabaja individualmente. No se atribuye trabajo de otras personas ni acuerdos inexistentes. |
 | Ciudadanía glocal | Contexto Huancayo, protección de datos y distinción entre servicios globales y condiciones locales. | Aceptación de interesados y revisión ética deben tener fuente; no se atribuyen opiniones. |
-| Comunicación efectiva | Siete reportes estructurados, tablas explicadas y trazabilidad. | La producción oral y escucha/coevaluación se demuestran al exponer, no mediante un texto preparado. |
+| Comunicación efectiva | Siete reportes estructurados, tablas explicadas y trazabilidad. | La comprensión de los interesados requiere comunicación y registro de decisiones reales; un texto no demuestra por sí solo esa comprensión. |
 | Medio ambiente y sostenibilidad | Indicadores con metodología y costo del ciclo de vida. | La equivalencia estimada no demuestra compensación comprada o cero carbono neto. |
 | Diseño y desarrollo de soluciones | Arquitectura modular, restricciones logísticas, escenarios y entrega persistente. | Las pruebas acotan casos; no garantizan todo comportamiento ni sustituyen usuario real. |
 

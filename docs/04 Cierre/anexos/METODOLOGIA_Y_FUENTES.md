@@ -1,6 +1,6 @@
 # Metodología y procedencia de la revisión de cierre
 
-**Revisión:** 1.1.0, 02/12/2026. Se leyeron las dos fuentes originales aportadas: Consigna.pdf y la consigna HTML de evaluación final. Sus nombres/hashes se conservan en fuentes-docentes.json (archivo auxiliar retirado de Git; registro conservado fuera del repositorio). Los documentos docentes son requisitos; no autorizan firmas, gastos, publicaciones o cambios de sistemas.
+**Revisión:** 1.4.0, 04/12/2026. Los reportes consolidan requisitos del proyecto, criterios, código, pruebas, fuentes de Jira y estimaciones. Los documentos originales de requisitos se mantienen como referencia de estructura y alcance, separados de los resultados ejecutados. Los informes no usan horarios de evaluación como hitos, riesgos o acciones del proyecto.
 
 ## Tres clases de información
 
@@ -10,11 +10,11 @@
 
 ## Historia y versionamiento
 
-Se conservan nombres oficiales V_1_0_0 de los siete contenedores para no romper la ruta exigida. La revisión interna 1.1.0 se documenta en el [historial](HISTORIAL_REVISIONES.md), con respaldo externo de lo sustituido y sin borrar fuentes históricas. La estimación individual no cambia el Acta profesional anterior ni autoriza un rebaseline. No se modifican datos, Jira, app o despliegue al revisar estos textos.
+Se conservan nombres oficiales V_1_0_0 de los siete contenedores para no romper la ruta exigida. La revisión interna vigente se documenta en el [historial](HISTORIAL_REVISIONES.md), con respaldo externo de lo sustituido y sin borrar fuentes históricas. La estimación individual no cambia el Acta profesional anterior ni autoriza un rebaseline. No se modifican datos, Jira, app o despliegue al revisar estos textos.
 
 ## Jira y radiadores
 
-Exportación del 20/11: 17 elementos EHAPP-8 a EHAPP-24, seis sprints; se excluyen épicas y EHAPP-25 administrativo. Se reprodujeron transiciones y cambios de estimación, incluidas reaperturas. Resultado: 13 Done, cuatro En curso y 68/84 SP. Son hechos de registro del corte, no productividad diaria o aceptación final. Los diagramas reconstruidos se distinguen de las dos capturas nativas. No se extrapolan eventos a diciembre.
+Exportación del 20/11: 17 elementos EHAPP-8 a EHAPP-24, seis sprints; se excluyen épicas y EHAPP-25 administrativo. Se reprodujeron transiciones y cambios de estimación, incluidas reaperturas. Resultado: 13 Done, cuatro En curso y 68/84 SP. Son hechos de registro del corte, no productividad diaria o aceptación final. Los diagramas reconstruidos se distinguen de las dos capturas nativas. La consulta independiente del 03/12 registra 15 Finalizada, dos En curso y 76/84 SP; no se usa para completar una serie diaria sin los eventos de transición.
 
 ## Calidad y operación
 
@@ -24,7 +24,7 @@ Sonar del 04/11 y los sondeos de rendimiento conservan su fecha/alcance; no se a
 
 ## Reproducción
 
-[Calculador y entradas](GUIA_REGISTRO_EVM.md); [campaña de cinco escenarios](CINCO_ESCENARIOS_AUTOMATIZADOS_20261123.md). El modo `estimado` del calculador conserva las fórmulas y rotula la naturaleza de las entradas. El modo real requiere fuentes privadas y no transforma ausencias en ceros. Los gráficos de esta revisión se generan desde CSV/JSON mediante ReportLab y se revisan renderizados. Los programas originales de cortes anteriores se conservan para su reproducción, no se ejecutan para sobrescribir la revisión vigente.
+[Calculador y entradas](GUIA_REGISTRO_EVM.md); [campaña de cinco escenarios](CINCO_ESCENARIOS_AUTOMATIZADOS_20261123.md). El modo `estimado` del calculador conserva las fórmulas y rotula la naturaleza de las entradas. El modo real requiere fuentes privadas y no transforma ausencias en ceros. Los gráficos derivados se generan desde sus fuentes y se revisan renderizados. El Burndown presenta solo registros hasta el 20/11, sin una diagonal proyectada a una fecha externa al proyecto. Las capturas nativas se conservan sin alterar. Los programas originales de cortes anteriores se conservan para su reproducción, no se ejecutan para sobrescribir la revisión vigente.
 
 Antes de integrar se comparan hashes, se comprueban enlaces y se escanean los archivos seleccionados. El respaldo queda fuera de PFA. No se hace commit/push en esta intervención.
 

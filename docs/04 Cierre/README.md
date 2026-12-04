@@ -1,6 +1,6 @@
 # Cierre de EcoLogística Huancayo — Semana 16
 
-**Revisión documental:** 1.3.0, 03/12/2026. **Responsable único:** Jordy Steve Chancasanampa Torres. Se mantiene la estructura oficial y se mejora el presupuesto, la redacción y la trazabilidad de ambos documentos de consigna.
+**Revisión documental:** 1.4.0, 04/12/2026. **Responsable único:** Jordy Steve Chancasanampa Torres. Los reportes consolidan el avance funcional, calidad, costos estimados, restricciones y acciones del proyecto; se conservan los cortes históricos de cada fuente.
 
 ## Siete reportes requeridos
 
@@ -21,7 +21,7 @@ La [estimación individual](anexos/ESTIMACION_COSTOS_V_1_0_0.md) valora 268 h a 
 - **Ejecutado:** campañas, respuestas HTTP, estados de base, capturas y registros Jira, cada uno con fecha y entorno.
 - **Estimado:** esfuerzo, tarifa, provisión, soporte y ciclo de vida; son supuestos explícitos de planificación.
 - **Ejemplo de cálculo:** importes del EVM y CSI ilustrativo 81,25; no gastos pagados ni opinión obtenida mediante encuesta.
-- **Posterior:** video, exposición y aceptación formal; se documentan cuando ocurran.
+- **Recepción de entregables:** las decisiones y conformidades se registran cuando existan. El enlace al video aportado el 04/12 está en su sección independiente.
 
 Se mantienen los informes y las imágenes seleccionadas; los archivos auxiliares retirados por el responsable no vuelven a incluirse en esta revisión. La revisión no modifica la app, datos o Jira. No se publica automáticamente en GitHub.
 

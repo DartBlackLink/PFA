@@ -1,47 +1,37 @@
 [← Volver al README Principal](../../README.md)
 
-# Reporte de Estado del Proyecto (Status Report)
+# Reporte de Estado del Proyecto
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Corte de seguimiento:** 03/12/2026. **Edición documental:** 04/12/2026. **Revisión:** 1.4.0. **Zona horaria:** America/Lima.
 
-**Periodo de revisión documental:** 24/11–03/12/2026; comparación con el corte técnico del 23/11. No se efectuó una nueva campaña funcional en diciembre.
-
-**Lectura del reporte:** resume qué se logró, qué requiere atención y cuál es el siguiente paso. Los cortes de noviembre describen pruebas ejecutadas; esta edición del 03/12 aclara su presentación sin repetirlas.
+**Periodo informado:** seguimiento consolidado hasta el 03/12, comparado con las evidencias técnicas del 20–23/11. Esta edición corrige el enfoque del informe; no representa una nueva ejecución de pruebas.
 
 ## 1. Información de Alcance
 
-- **Logros completados:** web ADMIN/REPARTIDOR publicada en Wasmer y conectada con Neon; caso de asignación, incidencia, revisión y entrega persistido el 20/11. La campaña del 23/11 verificó cinco escenarios y 23 controles. Se organizaron los siete reportes oficiales, sus gráficos y evidencias.
-- **Cambios al alcance:** mejora de la documentación y nuevo presupuesto de referencia para el proyecto individual. Se conserva el alcance funcional; no se declara otro sprint ni nueva versión de la aplicación.
-- **Información de calidad:** CI y Pruebas aprobaron el 20/11. Los problemas de lectura accesible/foco del instrumento se corrigieron y sus intentos se conservaron. No equivalen a defectos nuevos del backend.
-
-**Avance consultado en Jira el 03/12:** 15/17 elementos Finalizada y 76/84 SP (90,48 % de puntos); EHAPP-23/US-011 y EHAPP-24/US-012 siguen En curso. Este dato actualiza el seguimiento, no las pruebas de noviembre ni la aceptación docente.
+- **Logros:** web ADMIN/REPARTIDOR publicada en Wasmer y conectada con PostgreSQL en Neon. El flujo público documentado comprende pedido, propuesta vial, asignación, inicio, incidencia, aprobación de versión, acuse del repartidor y entrega persistida. Las correcciones de ubicación corresponden a Huancayo y alrededores.
+- **Avance de Jira:** la consulta del 03/12 registra 15/17 elementos Finalizada y 76/84 SP. EHAPP-23/US-011 y EHAPP-24/US-012 siguen En curso. Las pruebas existentes de alguna función no sustituyen el cierre de cada criterio.
+- **Cambios y calidad:** se conserva el alcance funcional y se aclara su trazabilidad. Se documentaron validaciones temporales, ETA persistida, consultas viales sin duplicados y correcciones del instrumento de navegador; no se declara un módulo nuevo en diciembre.
 
 ## 2. Información de Cronograma
 
-- **Actividades/hitos no completados:** medición humana de satisfacción, registro de costos ejecutados y formalización de la entrega. Video y exposición se atenderán después de esta revisión documental.
-- **Causa raíz:** la evidencia técnica se recopiló con más continuidad que horas, gastos y aceptación; los estados de sprint no acreditan ceremonias de cierre.
-- **Impacto:** riesgo documental para la evaluación prevista el 04/12, 14:00–14:20, según el cronograma recibido. Sin una red de dependencias aprobada no se informa un atraso oficial ni una ruta crítica calculada.
-- **Acciones:** contrastar los soportes de cada criterio, separar estimación y ejecución y confirmar las decisiones de cierre cuando ocurran. No cambiar fechas de Jira para hacer coincidir un relato.
+- **Situación:** existen fechas de pruebas y despliegue, pero el calendario de Jira mantiene Sprint 1 active y Sprints 2–6 future. Finalizar incidencias y cerrar administrativamente sus sprints son hechos distintos.
+- **Actividades abiertas:** revisar los criterios pendientes de US-011/US-012, conciliar el calendario de iteraciones y completar registros de esfuerzo/costos y valoración de usuarios.
+- **Causa e impacto:** el desarrollo y las campañas quedaron mejor registrados que la gestión. Esto limita medir velocidad por sprint, desviación de fechas y costo ejecutado; no demuestra una caída del sistema. Sin una línea base temporal suficiente no se cuantifica atraso ni ruta crítica.
+- **Acción:** asociar cada pendiente con criterio, resultado de prueba y decisión de cierre, conservando las fechas originales.
 
 ## 3. Información de Costos
 
-- **Costo estimado del alcance individual:** S/5 500 de base; el esfuerzo propio está valorado, aunque se utilicen herramientas sin canon de licencia. **Fondos ejecutados:** no registrados con soporte; no se sustituyen por S/0 ni por el importe estimado.
-- **Estimación actual:** 268 h a S/20/h más S/140 de provisión directa: base S/5 500; reserva de gestión S/550 fuera del BAC; envolvente S/6 050.
-- **Variación e impacto:** la desviación contable real no es calculable. El reporte EVM explica los índices mediante importes de referencia; no acredita consumo de reserva.
-- **Acción:** completar los registros ejecutados con soporte y revisar la propuesta antes de aprobarla como línea base.
+- **Estimación del alcance individual:** 268 h × S/20/h = S/5 360; más S/140 de provisión directa: **base S/5 500**. Reserva de gestión S/550 separada; envolvente S/6 050.
+- **Ejecución:** los 17 elementos consultados no contienen worklogs ni se aportó un registro económico completo. No se interpreta esa ausencia como costo cero; la estimación tampoco se presenta como desembolso.
+- **Impacto y acción:** no puede calcularse variación contable real. Mantener presupuesto por paquetes, registrar horas/gastos con soporte y separar reserva, proyección y costo incurrido.
 
 ## 4. Proyección (Look Ahead)
 
-- **Entregables:** revisión documental con el docente, registro de observaciones, preparación posterior del video y demostración oral. Mantener intactas las rutas ya finalizadas y preparar un caso QA nuevo si se requiere operar otra entrega.
-- **Costos previstos:** las 24 h de documentación/cierre y 16 h de publicación/transferencia están incluidas en la base de referencia, equivalentes a S/800; son bolsas del plan, no un saldo pendiente medido; no se añaden de nuevo al BAC.
-
-**Criterio de seguimiento:** una actividad se cierra con su resultado y soporte; por ejemplo, una ruta requiere estado final guardado y recepción de versión, no solo una captura del mapa.
+- **Próximo trabajo:** verificar y cerrar criterios abiertos del backlog, mantener regresiones de asignación/reoptimización, completar registros de gestión y documentar la recepción de los entregables. Utilizar casos QA nuevos sin alterar entregas finalizadas.
+- **Recursos previstos:** documentación/cierre (24 h) y publicación/transferencia (16 h) suman S/800 estimados ya incluidos en la base. Son paquetes de planificación, no un saldo pendiente medido ni un importe adicional.
 
 ## 5. Riesgos, Incidentes y Comentarios
 
-Dependencia de mapas/hosting, latencia pública y falta de datos de gestión. No hubo un nuevo incidente operativo comprobado en esta revisión. El responsable mantiene fuentes, respaldos y accesos privados; la aceptación docente se registrará cuando exista.
+Persisten dependencias de mapas/hosting y latencia de red, además de limitaciones del seguimiento económico y de satisfacción. No se ha verificado un incidente operativo nuevo en esta edición. Se conservan datos, accesos privados, historial de versiones y pruebas de los cortes identificados.
 
-[Presupuesto y supuestos](anexos/ESTIMACION_COSTOS_V_1_0_0.md) · [Campaña técnica](anexos/CINCO_ESCENARIOS_AUTOMATIZADOS_20261123.md) · [Acciones](anexos/PENDIENTES_PARA_CIERRE.md).
-
-
-[Índice de cierre](README.md) · [Fuentes, alcance de las cifras e historial](anexos/METODOLOGIA_Y_FUENTES.md).
+[Índice de cierre](README.md) · [Fuentes e historial](anexos/METODOLOGIA_Y_FUENTES.md) · [Acciones de cierre](anexos/PENDIENTES_PARA_CIERRE.md).

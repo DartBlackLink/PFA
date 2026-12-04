@@ -2,19 +2,19 @@
 
 # Tableros de Control Híbridos (Hybrid Dashboards)
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Corte de seguimiento:** 03/12/2026. **Edición documental:** 04/12/2026. **Revisión:** 1.4.0. **Zona horaria:** America/Lima.
 
 **Frecuencia de actualización:** después de una integración verificada, un cambio de backlog o una revisión de entrega. Esta publicación es una instantánea documental, no monitoreo en tiempo real.
 
 ## 1. Justificación de Métricas (Principio Less is More)
 
-El docente necesita rastrear requisito, implementación y evidencia; el responsable necesita distinguir operación, planificación y pendientes; ADMIN/REPARTIDOR necesitan estados y versiones coherentes. Cada indicador tiene unidad, fuente, fecha y decisión asociada. No se promedian cobertura, SP, encuestas y éxito de pruebas como si fueran la misma variable.
+El responsable del proyecto necesita relacionar requisito, implementación y evidencia, y distinguir operación, planificación y pendientes. ADMIN/REPARTIDOR necesitan estados y versiones coherentes. Cada indicador tiene unidad, fuente, fecha y decisión asociada. No se promedian cobertura, SP, encuestas y éxito de pruebas como si fueran la misma variable.
 
 **Por qué es híbrido:** combina el seguimiento predictivo de presupuesto, hitos y entregables con el seguimiento adaptativo del backlog y las pruebas de los incrementos. El tablero ayuda a decidir dónde actuar; no reemplaza los reportes que justifican cada cifra.
 
 ## 2. Tabla Semáforo (RAG Chart) por Componente
 
-Verde: evidencia suficiente para el caso descrito. Ámbar: preparado o con alcance limitado. Rojo: requisito sin evidencia de ejecución. El color no es una calificación docente.
+Verde: evidencia suficiente para el caso descrito. Ámbar: preparado o con alcance limitado. Rojo: requisito sin evidencia de ejecución. El estado se limita a los casos y fuentes indicados, no a todas las combinaciones posibles.
 
 | Componente / Entregable | Enfoque | Estado | Observación / Umbral |
 |---|---|---|---|

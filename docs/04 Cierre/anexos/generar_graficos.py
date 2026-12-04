@@ -54,12 +54,11 @@ for key,color in [('alcance_sp',GRAY),('finalizados_sp',G)]:d.add(PolyLine([v fo
 date_ticks(d,xf,len(series));legend(d,[('Alcance SP',GRAY),('Finalizados SP',G)]);text(d,95,60,'Al corte: 68/84 SP en Done. Los cambios tardíos reflejan el registro, no horas de trabajo.',12)
 save(d,'01-burnup-real')
 
-d=base('Burndown observado y referencia propuesta','La línea ideal es didáctica; no sustituye una línea base autorizada. Fecha de examen: 04/12.','OBSERVADO JIRA + REFERENCIA DIDÁCTICA')
-xf,yf=axes(d,90);start=date.fromisoformat(dates[0]);deadline=date(2026,12,4);total=(deadline-start).days
-d.add(PolyLine([v for i,r in enumerate(series) for v in (xf(i,total+1),yf(r['restantes_sp']))],strokeColor=B,strokeWidth=3))
-d.add(Line(xf(0,total+1),yf(84),xf(total,total+1),yf(0),strokeColor=A,strokeWidth=2,strokeDashArray=[7,4]))
-for i in [0,14,28,42,total]:text(d,xf(i,total+1)-20,85,(start.fromordinal(start.toordinal()+i)).isoformat()[5:],10,GRAY)
-legend(d,[('Restantes registrados SP',B),('Referencia no aprobada 84 a 0',A)]);text(d,95,60,'La curva real termina el 20/11 en 16 SP; no se extrapolan finalizaciones futuras.',12)
+d=base('Burndown observado del registro Jira','Solo datos del corte: sin fecha objetivo ni finalizaciones proyectadas.')
+xf,yf=axes(d,90)
+d.add(PolyLine([v for i,r in enumerate(series) for v in (xf(i,len(series)),yf(r['restantes_sp']))],strokeColor=B,strokeWidth=3))
+date_ticks(d,xf,len(series));legend(d,[('Restantes registrados SP',B)])
+text(d,95,60,'La serie termina el 20/11 en 16 SP; no se extrapolan finalizaciones futuras.',12)
 save(d,'02-burndown-real-referencia')
 
 d=base('Flujo acumulado de elementos Jira','Reproducción diaria de estados desde el historial; excluye épicas y EHAPP-25.')
@@ -106,11 +105,11 @@ d=base('Indicadores seleccionados: unidades separadas','Las barras no se promedi
 metrics=[('E2E GitHub 20/11: 30/30',100,G),('Regresiones accesibilidad GitHub: 15/15',100,G),('Jira Done: 68/84 SP',68/84*100,B),('Cobertura combinada backend local 18/11',90.0625,B)]
 for j,(label,value,color) in enumerate(metrics):
  y=490-j*100;text(d,50,y+32,label,16);d.add(Rect(50,y,870,18,fillColor=LIGHT,strokeColor=None));d.add(Rect(50,y,870*value/100,18,fillColor=color,strokeColor=None));text(d,935,y+2,f'{value:.2f} %',14,color)
-text(d,50,70,'No hay puntaje SUS ni CSI humano. Los 68 SP no representan 80,95 % de aceptación docente.',12)
+text(d,50,70,'No hay puntaje SUS ni CSI humano. Los 68 SP no representan 80,95 % de recepción global del producto.',12)
 save(d,'07-indicadores-verificados')
 
 d=base('Radiador de retrospectiva consolidada','Elaborado al corte desde retrospectivas existentes; no prueba una reunión de cierre celebrada.','RECONSTRUCCIÓN / retrospectivas documentadas')
-cols=[('Mantener',G,['Conservar datos y evidencia','Contrastar UI, API y base','Probar rechazo sin escritura','Mantener historia del fallo']),('Mejorar',A,['Registrar tiempos y costos','No confundir prueba con SUS','Acordar calendario real','No depender solo de health']),('Acciones',B,['Jordy: reunir SUS real','Jordy: automatizar CD Wasmer','Jordy: registrar EVM real','Jordy: grabar video final'])]
+cols=[('Mantener',G,['Conservar datos y evidencia','Contrastar UI, API y base','Probar rechazo sin escritura','Mantener historia del fallo']),('Mejorar',A,['Registrar tiempos y costos','No confundir prueba con SUS','Acordar calendario real','No depender solo de health']),('Acciones',B,['Jordy: reunir SUS real','Jordy: automatizar CD Wasmer','Jordy: registrar EVM real','Jordy: registrar aceptación'])]
 for j,(title,color,rows) in enumerate(cols):
  x=35+j*350;d.add(Rect(x,115,330,430,fillColor=colors.HexColor('#f5f8fb'),strokeColor=LIGHT));d.add(Rect(x,495,330,50,fillColor=color,strokeColor=None));text(d,x+15,512,title,18,colors.white,True)
  for n,row in enumerate(rows):

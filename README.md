@@ -131,7 +131,6 @@ Actualización del 20/11/2026: se continúan los anexos de control y cierre con 
 - [Pendientes y forma de completarlos](docs/04%20Cierre/anexos/PENDIENTES_PARA_CIERRE.md).
 - [CI aprobado](https://github.com/DartBlackLink/PFA/actions/runs/44776357136) y [pruebas aprobadas](https://github.com/DartBlackLink/PFA/actions/runs/44776356843).
 
-Según el cronograma recibido, el turno del responsable es el 04/12/2026 de 14:00 a 14:20, America/Lima: diez minutos de gestión y diez de demostración funcional. El video de unos cinco minutos es una entrega aparte; no sustituye automáticamente la demostración en vivo.
 
 
 

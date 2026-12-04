@@ -21,6 +21,6 @@ Completar [DATOS_EVM_REALES.csv](DATOS_EVM_REALES.csv) y [HORAS_Y_GASTOS_REALES.
 python "docs/04 Cierre/anexos/calcular_evm.py" "docs/04 Cierre/anexos/DATOS_EVM_REALES.csv" --modo real --evidencias-dir "$env:LOCALAPPDATA/EcoLogistica/evidencias-costos" --salida "reports/semana16/evm-real.json"
 ```
 
-Actualmente el registro real carece de filas. El programa debe rechazarlo, no publicar AC cero. Los comprobantes se conservan fuera de Git y las referencias son nombres relativos dentro de un directorio privado. Comprobar que un archivo existe no certifica autenticidad contable ni aceptación docente.
+Actualmente el registro real carece de filas. El programa debe rechazarlo, no publicar AC cero. Los comprobantes se conservan fuera de Git y las referencias son nombres relativos dentro de un directorio privado. Comprobar que un archivo existe no certifica autenticidad contable ni aceptación del entregable.
 
 [Presupuesto y supuestos](ESTIMACION_COSTOS_V_1_0_0.md) · Datos calculados (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) · [README principal](../../../README.md).

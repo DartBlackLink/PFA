@@ -2,9 +2,9 @@
 
 # Reporte Final del Proyecto (Final Project Report)
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Corte de seguimiento:** 03/12/2026. **Edición documental:** 04/12/2026. **Revisión:** 1.4.0. **Zona horaria:** America/Lima.
 
-**Fecha de cierre:** revisión técnica-documental al 03/12/2026. La aceptación administrativa final no está formalizada. El reporte reúne resultados disponibles y decisiones de preparación, sin reemplazar la recepción real de la entrega.
+**Estado de cierre:** consolidación técnica y de gestión con fuentes hasta el 03/12/2026. La aceptación administrativa final no está formalizada. El reporte reúne resultados disponibles y decisiones de preparación, sin reemplazar la recepción real de la entrega.
 
 ## 1. Descripción General del Proyecto
 
@@ -41,7 +41,7 @@ Los clientes Android y sus evidencias previas se conservan, pero esta revisión 
 | Cinco escenarios públicos | 23/11 | 23 controles finales; 14 contextos con diagnóstico; sin escrituras operativas. Mapas y teselas revisados en las capturas finales. |
 | Revisión documental | 02/12 | Presupuesto estimado, nuevas tablas EVM y gráficos coherentes; no nueva ejecución funcional de la aplicación. |
 
-**Requisitos eximidos o variaciones:** no existe dispensa docente documentada. Encuestas y costo real no se acreditan mediante tests. CD Wasmer y el umbral público de respuesta siguen como compromisos del expediente anterior; no se añaden como nuevos criterios de Semana 16. En los 27 sondeos del 20/11 los tiempos de ida/vuelta superaron 500 ms, incluyendo red/TLS. No se sustituyen por métricas locales ni se presentan como tiempo interno del servidor.
+**Requisitos eximidos o variaciones:** no hay una decisión registrada que elimine requisitos pendientes del producto. Encuestas y costo real no se acreditan mediante tests. CD Wasmer y el umbral público de respuesta siguen como compromisos del expediente anterior; se conservan como pendientes técnicos de sus expedientes. En los 27 sondeos del 20/11 los tiempos de ida/vuelta superaron 500 ms, incluyendo red/TLS. No se sustituyen por métricas locales ni se presentan como tiempo interno del servidor.
 
 **Lectura de la calidad:** las pruebas backend examinan reglas y contratos; las Flutter, componentes y comportamiento del cliente; las E2E recorren acciones desde el navegador. La cobertura indica qué código instrumentado fue ejercitado: 90,0625 % corresponde al backend del corte indicado, no al porcentaje de toda la aplicación terminada.
 
@@ -56,10 +56,9 @@ Los clientes Android y sus evidencias previas se conservan, pero esta revisión 
 | Publicación manual | Adaptativo | Sin baseline temporal aprobada aportada | 19/11 | Web/API/Neon comprobados; no despliegue automático. |
 | Flujo público completo | Adaptativo | Campaña técnica QA | 20/11 | Ruta FINALIZADA v2 recibida; no entrega comercial. |
 | Revisión multi-resolución | Adaptativo | Cinco escenarios de verificación | 23/11 | Casos de consulta/validación; no encuesta de cinco personas. |
-| Actualización documental | Predictivo | Preparación de evaluación final | 02/12 | No cambia estados de Jira ni datos operativos. |
-| Sustentación | Predictivo | 04/12, 14:00–14:20 según cronograma recibido | No realizada al corte | Confirmar turno si el docente comunica cambios. |
+| Actualización documental | Predictivo | Consolidación de resultados y costos estimados | 02/12 | No cambia estados de Jira ni datos operativos. |
 
-La preparación del video y la exposición se atenderá después de esta intervención documental. Esa decisión no modifica los entregables de la consigna.
+El cronograma se presenta mediante hitos del desarrollo, despliegue y verificación. No se deducen cierres de sprint o duraciones reales a partir de una actualización documental.
 
 ### 2.4 Costo
 
@@ -86,9 +85,9 @@ La preparación del video y la exposición se atenderá después de esta interve
 
 **Transición operativa:** Jordy conserva el desarrollo en D:/UC/App/ecologistica y la copia de publicación en PFA. Código, migraciones, instrucciones y evidencias están separados; los accesos se entregan privadamente. Preparar un caso nuevo para demostrar operaciones; mantener intactas las rutas finalizadas y sus fechas.
 
-**Criterio de transición:** la entrega debe permitir localizar código, migraciones, instrucciones, evidencia y accesos privados. La demostración debe distinguir propuesta calculada, asignación confirmada, nueva versión aprobada y acuse del repartidor; ninguna de esas acciones sustituye a las otras.
+**Criterio de transición:** la entrega debe permitir localizar código, migraciones, instrucciones, evidencia y accesos privados. La operación debe distinguir propuesta calculada, asignación confirmada, nueva versión aprobada y acuse del repartidor; ninguna de esas acciones sustituye a las otras.
 
-**Cierre administrativo:** registrar receptor, versión, observaciones, decisiones y soporte cuando la revisión ocurra. No se documenta una firma o reunión inexistente. La entrega puede someterse a revisión documental; su título de reporte final no significa aceptación ya concedida.
+**Cierre administrativo:** registrar receptor, versión, observaciones, decisiones y soporte cuando la revisión ocurra. No se documenta una firma o reunión inexistente. La entrega puede someterse a revisión documental; la emisión del reporte no sustituye la recepción de los entregables.
 
 ![Ruta pública QA finalizada y versión recibida](evidencias/20261120-verificacion-publica/08-ruta-finalizada-version2.jpg)
 

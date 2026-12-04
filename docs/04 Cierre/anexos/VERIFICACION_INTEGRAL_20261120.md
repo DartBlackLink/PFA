@@ -49,9 +49,9 @@ Confirmación adicional de cliente, vehículo e incidencia (archivo auxiliar ret
 
 ![Caso finalizado, versión 2 recibida](../evidencias/20261120-verificacion-publica/08-ruta-finalizada-version2.jpg)
 
-## Contraste con la rúbrica
+## Alcance y límites del resultado al corte
 
-Los siete archivos y enlaces existen, las fórmulas EVM se verifican y los datos simulados permanecen rotulados. Se añadieron capturas auténticas y una respuesta real de ánimo actual. No existen costos/horas reales aportados, SUS/CSI completos, MP4 grabado ni aceptación docente. Las curvas agregadas son reconstrucciones, no capturas históricas de un sprint cerrado. El ensayo funcional no certifica todas las combinaciones ni reemplaza la demostración oral de diez minutos. No se asigna una nota ni se declara 100 % de cumplimiento.
+Los siete archivos y enlaces existen, las fórmulas EVM se verifican y los datos simulados permanecen rotulados. Se añadieron capturas auténticas y una respuesta real de ánimo actual. Al corte de esta campaña no constan registros completos de costos/horas, resultados SUS/CSI o recepción formal de los entregables. Las curvas agregadas son reconstrucciones, no capturas históricas de un sprint cerrado. El ensayo funcional no certifica todas las combinaciones ni sustituye la validación de criterios pendientes. No se declara cumplimiento integral a partir de una campaña acotada.
 
 Hubo incidencias de la herramienta al editar Flutter con `setValue`, al actuar durante una transición y al aplicar un selector exacto a una etiqueta con tooltip duplicado. Se resolvieron usando entrada de teclado, lectura de estado actual y controles observados. No se registran como defectos corregidos de la aplicación. La extracción de un lector PDF sustituyó algunos acentos; la renderización visual conservó correctamente esos caracteres.
 
