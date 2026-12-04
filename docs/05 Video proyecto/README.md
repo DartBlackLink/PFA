@@ -8,6 +8,6 @@ El video reúne una presentación general del problema y de la solución, junto 
 
 ## Enlace del video en Google Drive
 
-**Pendiente de incorporar el enlace.**
+[Ver video de EcoLogística Huancayo en Google Drive](https://drive.google.com/file/d/11wMzzeaiM9xgA5EKcNE8mJ9pIlyUnHFs/view?usp=sharing)
 
 [Volver al cierre](../04%20Cierre/README.md) · [Volver al README principal](../../README.md).

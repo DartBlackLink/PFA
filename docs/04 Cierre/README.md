@@ -31,6 +31,6 @@ Se mantienen los informes y las imágenes seleccionadas; los archivos auxiliares
 
 ## Video del proyecto
 
-[Resumen y enlace de Google Drive](../05%20Video%20proyecto/README.md). Se reserva una sola página para describir el proyecto y añadir el enlace; no se incluye guion ni se declara grabado el video.
+[Resumen y enlace de Google Drive](../05%20Video%20proyecto/README.md). La página contiene el resumen del proyecto y el enlace de Drive proporcionado por el responsable el 04/12/2026; no se incluye guion.
 
 **Actualización de coherencia:** base estimada S/5 500, reserva separada S/550 y consulta Jira del 03/12 con 15/17 elementos Finalizada y 76/84 SP. Las imágenes históricas y los importes del ejercicio EVM conservan sus fechas y bases de cálculo.

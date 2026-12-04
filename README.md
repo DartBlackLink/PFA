@@ -127,7 +127,7 @@ Actualización del 20/11/2026: se continúan los anexos de control y cierre con 
 - [07 Reporte Final de Lecciones Aprendidas V_1_0_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)
 
 - [Índice y matriz del cierre](docs/04%20Cierre/README.md).
-- [Video del proyecto: resumen y enlace de Drive](docs/05%20Video%20proyecto/README.md). El enlace se incorporará cuando esté disponible.
+- [Video del proyecto: resumen y enlace de Drive](docs/05%20Video%20proyecto/README.md). Enlace de Google Drive incorporado el 04/12/2026.
 - [Pendientes y forma de completarlos](docs/04%20Cierre/anexos/PENDIENTES_PARA_CIERRE.md).
 - [CI aprobado](https://github.com/DartBlackLink/PFA/actions/runs/44776357136) y [pruebas aprobadas](https://github.com/DartBlackLink/PFA/actions/runs/44776356843).
 
