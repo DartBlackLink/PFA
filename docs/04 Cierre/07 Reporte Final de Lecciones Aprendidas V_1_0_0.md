@@ -2,9 +2,11 @@
 
 # Reporte Final de Lecciones Aprendidas (Final Lessons Learned Report)
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 02/12/2026. **Revisión:** 1.1.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
 
-**Fecha de reunión de cierre:** no consta una reunión formal celebrada. Se consolida el aprendizaje documentado por el responsable hasta el 02/12; se preservan las retrospectivas de cada sprint y las evidencias de prueba.
+**Fecha de reunión de cierre:** no consta una reunión formal celebrada. Se consolida el aprendizaje documentado por el responsable hasta el 03/12; se preservan las retrospectivas de cada sprint y las evidencias de prueba.
+
+**Cómo leer la matriz:** cada fila reúne una experiencia, lo que conviene repetir, el problema que debe evitarse y una recomendación aplicable. No se limita a decir que hubo errores: transforma lo ocurrido en una forma concreta de trabajar mejor.
 
 ## 1. Matriz Consolidada de Aprendizajes
 
@@ -29,6 +31,10 @@ En gestión, faltó registrar horas, gastos y aceptación con la misma continuid
 
 El responsable mantendrá las regresiones, el historial y las credenciales fuera de Git. Video, exposición y aceptación se prepararán después de la revisión documental. Los compromisos siguientes tienen responsable, resultado verificable y condición de cierre; no se afirma que ya se ejecutaron.
 
+**Aplicación práctica de lo aprendido:** ante coordenadas repetidas, deduplicar la consulta vial y reconstruir correctamente sus índices; ante una nueva versión, comprobar aprobación, acuse y datos guardados; ante un fallo visual del robot, revisar foco y carga antes de modificar la lógica. En los tres casos se conserva el resultado esperado y se añade o mantiene una regresión que detecte la repetición del problema.
+
+**Ajuste de gestión comprobado:** la consulta Jira del 03/12 permite describir 15/17 elementos finalizados sin sobrescribir la gráfica histórica de 13/17. Se mantiene como aprendizaje registrar horas y costos durante la ejecución: los 17 elementos consultados no tienen worklogs. La estimación positiva de S/5 500 valora el alcance; el estado Finalizada no demuestra un pago ni autoriza convertir SP en horas.
+
 | Compromiso | Responsable | Evidencia para cerrarlo |
 |---|---|---|
 | Registrar esfuerzo/costos con soporte durante la ejecución | Jordy | Partes por fecha y referencia, presupuesto revisado y costo ejecutado distinguido del estimado. |
@@ -39,4 +45,4 @@ El responsable mantendrá las regresiones, el historial y las credenciales fuera
 [Retrospectiva Sprint 4](../03%20Implementaci%C3%B3n/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md) · [Corrección de Actions](../03%20Implementaci%C3%B3n/evidencias/20261120-correccion-actions/RESULTADOS.md) · [Campaña pública](anexos/CINCO_ESCENARIOS_AUTOMATIZADOS_20261123.md).
 
 
-[Índice de cierre](README.md) · [Fuentes, alcance de las cifras e historial](anexos/METODOLOGIA_Y_FUENTES.md) · [Control de rúbrica](anexos/CONTROL_RUBRICA_SEMANA16.md).
+[Índice de cierre](README.md) · [Fuentes, alcance de las cifras e historial](anexos/METODOLOGIA_Y_FUENTES.md).

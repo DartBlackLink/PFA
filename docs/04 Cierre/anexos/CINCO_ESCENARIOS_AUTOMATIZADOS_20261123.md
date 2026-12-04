@@ -23,11 +23,11 @@ Se usaron las dos cuentas existentes mediante archivos privados locales, nunca v
 3. Se usó la sincronización de foco ya existente en las pruebas del proyecto y se verificó el texto antes de pulsar Guardar. Se repitió solo A01: capacidad −1 rechazada y formulario cancelado. No se cambió la regla ni se aceptó cualquier valor para obtener un verde.
 4. La revisión visual detectó una captura tomada antes de cargar el mapa base. Se repitieron solo los tres escenarios cartográficos, añadiendo respuestas de teselas OSM 200 y espera de renderización. No se da por probado el mapa base solo por dibujar una línea.
 
-Se ejecutaron **14 contextos contando diagnóstico y repetición**, no catorce personas. El resumen muestra la última ejecución válida por cada uno de los cinco escenarios y conserva los cuatro informes: [intento 1](../evidencias/20261123-cinco-escenarios/intento-1.json), [intento 2](../evidencias/20261123-cinco-escenarios/intento-2.json), [corrección A01](../evidencias/20261123-cinco-escenarios/intento-3.json) y [mapas](../evidencias/20261123-cinco-escenarios/intento-4.json). No se ocultan los fallos.
+Se ejecutaron **14 contextos contando diagnóstico y repetición**, no catorce personas. El resumen muestra la última ejecución válida por cada uno de los cinco escenarios y conserva los cuatro informes: intento 1 (archivo auxiliar retirado de Git; registro conservado fuera del repositorio), intento 2 (archivo auxiliar retirado de Git; registro conservado fuera del repositorio), corrección A01 (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) y mapas (archivo auxiliar retirado de Git; registro conservado fuera del repositorio). No se ocultan los fallos.
 
 ## Resultados y límites
 
-[Resumen completo](../evidencias/20261123-cinco-escenarios/resumen.json) · [CSV](../evidencias/20261123-cinco-escenarios/escenarios.csv). Sin errores JavaScript ni HTTP API inesperados en los contextos registrados. Los tiempos conservados son del robot e incluyen red y arranque; no son tiempos humanos, satisfacción ni garantía de <500 ms. **SUS: sin respuestas; CSI: no medido.**
+Resumen completo (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) · CSV (archivo auxiliar retirado de Git; registro conservado fuera del repositorio). Sin errores JavaScript ni HTTP API inesperados en los contextos registrados. Los tiempos conservados son del robot e incluyen red y arranque; no son tiempos humanos, satisfacción ni garantía de <500 ms. **SUS: sin respuestas; CSI: no medido.**
 
 ## Cómo repetir
 

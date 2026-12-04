@@ -15,4 +15,4 @@
 
 Los compromisos de SUS/CD/rendimiento de Semana 14 siguen en su expediente. No se repiten pruebas de aplicación por una edición de texto; sí se verifican cálculos, gráficos, enlaces e integridad de archivos de esta revisión.
 
-[Control de rúbrica](CONTROL_RUBRICA_SEMANA16.md) · [Cierre](../README.md) · [README principal](../../../README.md).
+[Cierre](../README.md) · [README principal](../../../README.md).

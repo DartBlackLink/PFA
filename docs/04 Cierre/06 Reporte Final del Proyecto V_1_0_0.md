@@ -2,9 +2,9 @@
 
 # Reporte Final del Proyecto (Final Project Report)
 
-**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 02/12/2026. **Revisión:** 1.1.0. **Zona horaria:** America/Lima.
+**Proyecto:** EcoLogística Huancayo. **Responsable:** Jordy Steve Chancasanampa Torres, modalidad individual. **Fecha de corte documental:** 03/12/2026. **Revisión:** 1.3.0. **Zona horaria:** America/Lima.
 
-**Fecha de cierre:** revisión técnica-documental al 02/12/2026. La aceptación administrativa final no está formalizada. El reporte reúne resultados disponibles y decisiones de preparación, sin reemplazar la recepción real de la entrega.
+**Fecha de cierre:** revisión técnica-documental al 03/12/2026. La aceptación administrativa final no está formalizada. El reporte reúne resultados disponibles y decisiones de preparación, sin reemplazar la recepción real de la entrega.
 
 ## 1. Descripción General del Proyecto
 
@@ -14,6 +14,8 @@ El problema es organizar pedidos, recursos y recorridos respetando capacidad, ho
 
 Los clientes Android y sus evidencias previas se conservan, pero esta revisión se concentra en la web y la documentación. No hubo compilación Android ni validación nueva de un teléfono físico en diciembre.
 
+**Integración del producto:** Flutter presenta formularios y mapas; FastAPI comprueba permisos, datos y restricciones; PostgreSQL conserva pedidos, asignaciones e historial. Wasmer aloja la web/API y Neon la base publicada. Ver una pantalla demuestra interfaz; consultar el estado guardado permite contrastar persistencia.
+
 ## 2. Resumen de Desempeño
 
 ### 2.1 Alcance (Predictivo y Adaptativo)
@@ -22,7 +24,9 @@ Los clientes Android y sus evidencias previas se conservan, pero esta revisión 
 
 **Predictivo:** arquitectura, esquema/migraciones, restricciones, criterios de calidad y documentos. **Adaptativo:** backlog de 12 US y cinco EN, distribuido en seis sprints registrados. El Acta histórica proponía siete; la diferencia se explica mediante adenda y no se trata como una aprobación retrospectiva de rebaseline.
 
-**Evidencia de cumplimiento:** exportación del 20/11 con 13/17 Done y 68/84 SP; ensayos públicos del 19/20 y cinco escenarios del 23/11. **Variaciones e impacto:** cuatro elementos del corte Jira siguen En curso, hay funciones con pruebas que no equivalen a aceptación de cada criterio, y el cierre de gestión requiere fuentes adicionales. No se afirma aceptación integral por un porcentaje del tablero.
+**Evidencia de cumplimiento:** exportación del 20/11 con 13/17 Done y 68/84 SP; ensayos públicos del 19/20 y cinco escenarios del 23/11. **Variaciones e impacto:** cuatro elementos del corte histórico Jira estaban En curso, hay funciones con pruebas que no equivalen a aceptación de cada criterio, y el cierre de gestión requiere fuentes adicionales. No se afirma aceptación integral por un porcentaje del tablero.
+
+**Consulta Jira del 03/12:** 15/17 elementos Finalizada y 76/84 SP; dos elementos mantienen En curso: EHAPP-23/US-011 y EHAPP-24/US-012. La tabla por sprint del [reporte 05](05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) permite seguir las claves y distinguir el dato actual de las capturas históricas. No se cambió Jira ni se repitió la campaña funcional.
 
 ### 2.2 Calidad
 
@@ -38,6 +42,8 @@ Los clientes Android y sus evidencias previas se conservan, pero esta revisión 
 | Revisión documental | 02/12 | Presupuesto estimado, nuevas tablas EVM y gráficos coherentes; no nueva ejecución funcional de la aplicación. |
 
 **Requisitos eximidos o variaciones:** no existe dispensa docente documentada. Encuestas y costo real no se acreditan mediante tests. CD Wasmer y el umbral público de respuesta siguen como compromisos del expediente anterior; no se añaden como nuevos criterios de Semana 16. En los 27 sondeos del 20/11 los tiempos de ida/vuelta superaron 500 ms, incluyendo red/TLS. No se sustituyen por métricas locales ni se presentan como tiempo interno del servidor.
+
+**Lectura de la calidad:** las pruebas backend examinan reglas y contratos; las Flutter, componentes y comportamiento del cliente; las E2E recorren acciones desde el navegador. La cobertura indica qué código instrumentado fue ejercitado: 90,0625 % corresponde al backend del corte indicado, no al porcentaje de toda la aplicación terminada.
 
 ### 2.3 Cronograma
 
@@ -61,6 +67,8 @@ La preparación del video y la exposición se atenderá después de esta interve
 
 **Costo final real:** no registrado. **Estimación a la conclusión para explicar EVM:** S/5 756,23 según fórmula 3 del ejercicio; no costo final facturado. **Ciclo de vida a tres años:** S/9 000, sin reserva consumida, descuento ni inflación. [Supuestos y sensibilidad](anexos/ESTIMACION_COSTOS_V_1_0_0.md).
 
+**Costo visible y trazable:** los ocho paquetes suman S/5 360 de esfuerzo estimado: análisis S/480, backend S/960, ADMIN S/880, REPARTIDOR S/640, optimización/mapas/incidencias S/880, QA S/720, documentación S/480 y publicación S/320. Más S/140 de provisión = S/5 500. La relación con claves Jira se explica en el anexo de costos; son paquetes transversales, no importes a sumar por historia ni horas registradas en Jira.
+
 ## 3. Resumen de Riesgos, Incidentes e Impedimentos
 
 | ID / Descripción | Tipo | Impacto real documentado | Respuesta aplicada |
@@ -78,11 +86,13 @@ La preparación del video y la exposición se atenderá después de esta interve
 
 **Transición operativa:** Jordy conserva el desarrollo en D:/UC/App/ecologistica y la copia de publicación en PFA. Código, migraciones, instrucciones y evidencias están separados; los accesos se entregan privadamente. Preparar un caso nuevo para demostrar operaciones; mantener intactas las rutas finalizadas y sus fechas.
 
+**Criterio de transición:** la entrega debe permitir localizar código, migraciones, instrucciones, evidencia y accesos privados. La demostración debe distinguir propuesta calculada, asignación confirmada, nueva versión aprobada y acuse del repartidor; ninguna de esas acciones sustituye a las otras.
+
 **Cierre administrativo:** registrar receptor, versión, observaciones, decisiones y soporte cuando la revisión ocurra. No se documenta una firma o reunión inexistente. La entrega puede someterse a revisión documental; su título de reporte final no significa aceptación ya concedida.
 
 ![Ruta pública QA finalizada y versión recibida](evidencias/20261120-verificacion-publica/08-ruta-finalizada-version2.jpg)
 
-[Persistencia Neon](evidencias/20261120-verificacion-publica/cierre-publico-verificado.json) · [Matriz de aceptación](../03%20Implementaci%C3%B3n/MATRIZ_FINAL_BACKLOG_WEB.md) · [Restricciones y competencias de la consigna general](anexos/MATRIZ_RESTRICCIONES_Y_COMPETENCIAS.md).
+Persistencia Neon (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) · [Matriz de aceptación](../03%20Implementaci%C3%B3n/MATRIZ_FINAL_BACKLOG_WEB.md) · [Restricciones y competencias de la consigna general](anexos/MATRIZ_RESTRICCIONES_Y_COMPETENCIAS.md).
 
 
-[Índice de cierre](README.md) · [Fuentes, alcance de las cifras e historial](anexos/METODOLOGIA_Y_FUENTES.md) · [Control de rúbrica](anexos/CONTROL_RUBRICA_SEMANA16.md).
+[Índice de cierre](README.md) · [Fuentes, alcance de las cifras e historial](anexos/METODOLOGIA_Y_FUENTES.md).

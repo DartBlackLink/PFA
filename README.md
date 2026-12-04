@@ -127,15 +127,18 @@ Actualización del 20/11/2026: se continúan los anexos de control y cierre con 
 - [07 Reporte Final de Lecciones Aprendidas V_1_0_0](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)
 
 - [Índice y matriz del cierre](docs/04%20Cierre/README.md).
-- El material de video y exposición queda fuera de esta publicación, por decisión del responsable.
+- [Video del proyecto: resumen y enlace de Drive](docs/05%20Video%20proyecto/README.md). El enlace se incorporará cuando esté disponible.
 - [Pendientes y forma de completarlos](docs/04%20Cierre/anexos/PENDIENTES_PARA_CIERRE.md).
 - [CI aprobado](https://github.com/DartBlackLink/PFA/actions/runs/44776357136) y [pruebas aprobadas](https://github.com/DartBlackLink/PFA/actions/runs/44776356843).
 
 Según el cronograma recibido, el turno del responsable es el 04/12/2026 de 14:00 a 14:20, America/Lima: diez minutos de gestión y diez de demostración funcional. El video de unos cinco minutos es una entrega aparte; no sustituye automáticamente la demostración en vivo.
 
-Complemento del 23/11/2026: [control de rúbrica y preparación documental de Semana 16](docs/04%20Cierre/anexos/CONTROL_RUBRICA_SEMANA16.md), con cinco escenarios técnicos aprobados, capturas y cálculo EVM reproducible. Son pruebas automatizadas, no cinco personas ni resultados SUS. Video y sustentación se prepararán posteriormente.
 
 
 ## Revisión documental de Semana 16 — 02/12/2026
 
 Se mejoraron los siete reportes según ambas consignas, manteniendo sus nombres oficiales. El presupuesto individual estimado es S/5 500 de base y S/550 de reserva de gestión separada. Los importes de referencia permiten explicar EVM y no se presentan como gastos ejecutados. [Reportes vigentes](docs/04%20Cierre/README.md) · [Desglose, supuestos y ciclo de vida](docs/04%20Cierre/anexos/ESTIMACION_COSTOS_V_1_0_0.md) · [Historial de revisión](docs/04%20Cierre/anexos/HISTORIAL_REVISIONES.md). Video y exposición se atenderán después de esta revisión.
+
+### Aclaración de costos y avance — 03/12/2026
+
+El [cierre individual](docs/04%20Cierre/README.md) valora el esfuerzo y recursos en S/5 500 de base estimada, con reserva separada de S/550; usar herramientas sin canon no significa costo total nulo. La consulta actual de Jira registra 15/17 elementos Finalizada y 76/84 SP; las capturas históricas mantienen su corte. No se atribuyen costos ejecutados sin soporte ni se modifican estados de Jira.

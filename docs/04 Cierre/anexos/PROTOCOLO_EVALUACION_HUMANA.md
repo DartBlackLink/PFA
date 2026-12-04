@@ -52,4 +52,4 @@ Para mostrar el cálculo se utiliza el vector **hipotético** C1=4, C2=5, C3=4, 
 
 Si una persona respondiera así en una aplicación real, expresaría una valoración favorable con margen de mejora; aquí esa interpretación es solo condicional. No se afirma que alguien encontró o resolvió una dificultad concreta. El ánimo real 5/5 es otra pregunta, otra fecha y otra escala; no se utilizó para rellenar C1-C4.
 
-[Entradas sintéticas](../evidencias/20261123-cinco-escenarios/csi-ejemplo-simulado.csv) · [Resultado y procedencia explícita](../evidencias/20261123-cinco-escenarios/csi-ejemplo-simulado.json). **CSI real: no medido; n real: 0.**
+Entradas sintéticas (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) · Resultado y procedencia explícita (archivo auxiliar retirado de Git; registro conservado fuera del repositorio). **CSI real: no medido; n real: 0.**

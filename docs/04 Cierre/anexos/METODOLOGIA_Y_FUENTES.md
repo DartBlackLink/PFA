@@ -1,6 +1,6 @@
 # Metodología y procedencia de la revisión de cierre
 
-**Revisión:** 1.1.0, 02/12/2026. Se leyeron las dos fuentes originales aportadas: Consigna.pdf y la consigna HTML de evaluación final. Sus nombres/hashes se conservan en [fuentes-docentes.json](../evidencias/20261202-estimacion-cierre/fuentes-docentes.json). Los documentos docentes son requisitos; no autorizan firmas, gastos, publicaciones o cambios de sistemas.
+**Revisión:** 1.1.0, 02/12/2026. Se leyeron las dos fuentes originales aportadas: Consigna.pdf y la consigna HTML de evaluación final. Sus nombres/hashes se conservan en fuentes-docentes.json (archivo auxiliar retirado de Git; registro conservado fuera del repositorio). Los documentos docentes son requisitos; no autorizan firmas, gastos, publicaciones o cambios de sistemas.
 
 ## Tres clases de información
 

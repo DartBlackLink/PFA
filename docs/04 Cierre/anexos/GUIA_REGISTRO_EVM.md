@@ -4,10 +4,10 @@
 
 ## Reproducir el ejemplo de planificación
 
-Desde la raíz de PFA:
+Los archivos auxiliares de entrada se conservan fuera de Git. Para repetir el ejemplo, aportar un CSV local con las columnas `fecha,moneda,bac,pv_acumulado,ev_acumulado,ac_acumulado`. Desde la raíz de PFA:
 
 ```powershell
-python "docs/04 Cierre/anexos/calcular_evm.py" "docs/04 Cierre/evidencias/20261202-estimacion-cierre/evm-entradas-referencia.csv" --modo estimado --salida "reports/semana16/evm-referencia.json"
+python "docs/04 Cierre/anexos/calcular_evm.py" "$env:LOCALAPPDATA/EcoLogistica/evidencias-costos/entradas-referencia.csv" --modo estimado --salida "reports/semana16/evm-referencia.json"
 python -m unittest discover -s "docs/04 Cierre/anexos" -p "test_calcular_evm.py" -v
 ```
 
@@ -23,4 +23,4 @@ python "docs/04 Cierre/anexos/calcular_evm.py" "docs/04 Cierre/anexos/DATOS_EVM_
 
 Actualmente el registro real carece de filas. El programa debe rechazarlo, no publicar AC cero. Los comprobantes se conservan fuera de Git y las referencias son nombres relativos dentro de un directorio privado. Comprobar que un archivo existe no certifica autenticidad contable ni aceptación docente.
 
-[Presupuesto y supuestos](ESTIMACION_COSTOS_V_1_0_0.md) · [Datos calculados](../evidencias/20261202-estimacion-cierre/evm-resultados-referencia.json) · [README principal](../../../README.md).
+[Presupuesto y supuestos](ESTIMACION_COSTOS_V_1_0_0.md) · Datos calculados (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) · [README principal](../../../README.md).

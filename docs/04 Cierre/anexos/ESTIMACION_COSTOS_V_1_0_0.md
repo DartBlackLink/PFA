@@ -1,6 +1,6 @@
 # Estimación de costos del proyecto individual
 
-**Fecha de elaboración:** 02/12/2026. **Versión:** 1.0.0. **Moneda:** PEN. **Alcance:** web ADMIN/REPARTIDOR, backend, datos, pruebas y documentación. No es una factura, una autorización de gasto ni una reconstrucción de horas realmente trabajadas.
+**Fecha de elaboración:** 02/12/2026. **Versión:** 1.1.0. **Revisión de trazabilidad:** 03/12/2026. **Moneda:** PEN. **Alcance:** web ADMIN/REPARTIDOR, backend, datos, pruebas y documentación. No es una factura, una autorización de gasto ni una reconstrucción de horas realmente trabajadas.
 
 ## 1. Método y supuestos
 
@@ -24,13 +24,28 @@ Se estima por paquetes de trabajo a partir de los componentes existentes. Se val
 
 La reserva se mantiene **fuera del BAC** para no contar dos veces el mismo recurso. No se declara utilizada. El presupuesto vigente de este anexo es una nueva propuesta para el alcance individual; no reemplaza retroactivamente la línea base profesional del caso de clase ni la convierte en gastos reales.
 
+**Relación de paquetes y trabajo verificado en Jira (consulta 03/12):**
+
+| Paquete estimado | Claves relacionadas / fase | Relación con el avance |
+|---|---|---|
+| Análisis/modelado S/480 y documentación S/480 | Requisitos y seguimiento transversales; EN-005/EHAPP-22 | Preparación y evidencia de los seis sprints; no se vuelve a cargar por cada historia. |
+| Backend/datos S/960 | EN-001 y reglas comunes de US-001 a US-012 | Soporte compartido; su valor está incluido una sola vez. |
+| ADMIN S/880 y REPARTIDOR S/640 | US-001/002/003/004/006/007/008/009/010; US-011/012 en seguimiento | Formularios y operación por rol; las incidencias no contienen horas registradas. |
+| Optimización/mapas/incidencias S/880 | US-005/006/009/010 y EN-002; Sprints 3–5 | Motor y recorrido local con operación de versiones. |
+| QA/seguridad/responsive S/720 | EN-002/003/004/005 y criterios de las US | Verificación transversal; no confundir su costo estimado con cobertura o SP. |
+| Publicación/transferencia S/320 y provisión S/140 | Preparación y hosting/operación de la entrega | Tiempo de configuración y recursos de referencia, aun usando planes gratuitos. |
+
+Las claves contextualizan los paquetes; **no distribuyen retroactivamente horas o dinero por incidencia**. Los importes se contabilizan una vez en el presupuesto de ocho paquetes, sin convertir SP ni duplicar componentes compartidos. Jira confirma 15/17 elementos Finalizada y 76/84 SP; cero worklogs en los 17 elementos significa ausencia de registro, no trabajo ni costo nulos.
+
+
+
 ## 2. Factibilidad y sensibilidad
 
 Las 268 horas equivalen a unas 22,3 h/semana si se distribuyeran en doce semanas. Esa equivalencia sirve para revisar viabilidad, no demuestra el horario que se trabajó. Manteniendo horas y provisión, una tarifa de S/15/h daría S/4 160 de base; S/25/h, S/6 840. Con tarifa S/20/h y variación de esfuerzo ±20 %, la base estaría entre S/4 428 y S/6 572, antes de reserva. Estas bandas evitan presentar una estimación puntual como exactitud contable.
 
 ## 3. Referencias del ejercicio EVM
 
-El reporte 03 utiliza BAC S/5 500. Para mostrar las fórmulas, se modelan tres cortes comparativos con PV, EV e importe AC de referencia. Los cortes fueron preparados el 02/12; **no son registros financieros capturados en las fechas de las pruebas**. El AC ejecutado y la aceptación monetaria real siguen sin soporte aportado. [Entradas](../evidencias/20261202-estimacion-cierre/evm-entradas-referencia.csv) · [Cálculo exacto](../evidencias/20261202-estimacion-cierre/evm-resultados-referencia.json).
+El reporte 03 utiliza BAC S/5 500. Para mostrar las fórmulas, se modelan tres cortes comparativos con PV, EV e importe AC de referencia. Los cortes fueron preparados el 02/12; **no son registros financieros capturados en las fechas de las pruebas**. El AC ejecutado y la aceptación monetaria real siguen sin soporte aportado. Entradas (archivo auxiliar retirado de Git; registro conservado fuera del repositorio) · Cálculo exacto (archivo auxiliar retirado de Git; registro conservado fuera del repositorio).
 
 ## 4. Costo de ciclo de vida
 

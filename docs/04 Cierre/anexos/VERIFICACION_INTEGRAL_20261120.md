@@ -37,11 +37,11 @@
 
 **41 comprobaciones HTTP registradas:** 27 iniciales, 10 posteriores y 4 de confirmación adicional. Son operaciones/contratos; no se cuentan como 41 tests unitarios ni se suman a las suites históricas.
 
-[Confirmación adicional de cliente, vehículo e incidencia](../evidencias/20261120-verificacion-publica/adicionales-verificados.json).
+Confirmación adicional de cliente, vehículo e incidencia (archivo auxiliar retirado de Git; registro conservado fuera del repositorio).
 
-- [27 comprobaciones HTTPS iniciales](../evidencias/20261120-verificacion-publica/api-lectura.json).
-- [Estado final y lectura directa Neon](../evidencias/20261120-verificacion-publica/cierre-publico-verificado.json).
-- [Runs GitHub consultados](../evidencias/20261120-verificacion-publica/github-actions-verificado.json).
+- 27 comprobaciones HTTPS iniciales (archivo auxiliar retirado de Git; registro conservado fuera del repositorio).
+- Estado final y lectura directa Neon (archivo auxiliar retirado de Git; registro conservado fuera del repositorio).
+- Runs GitHub consultados (archivo auxiliar retirado de Git; registro conservado fuera del repositorio).
 - [PDF generado por el backend público](../evidencias/20261120-verificacion-publica/reporte-ruta-qa-final.pdf).
 - [Vista renderizada y revisada del PDF](../evidencias/20261120-verificacion-publica/reporte-ruta-qa-final.png).
 

@@ -1,6 +1,6 @@
 # Cierre de EcoLogística Huancayo — Semana 16
 
-**Revisión documental:** 1.1.0, 02/12/2026. **Responsable único:** Jordy Steve Chancasanampa Torres. Se mantiene la estructura oficial y se mejora el presupuesto, la redacción y la trazabilidad de ambos documentos de consigna.
+**Revisión documental:** 1.3.0, 03/12/2026. **Responsable único:** Jordy Steve Chancasanampa Torres. Se mantiene la estructura oficial y se mejora el presupuesto, la redacción y la trazabilidad de ambos documentos de consigna.
 
 ## Siete reportes requeridos
 
@@ -23,8 +23,14 @@ La [estimación individual](anexos/ESTIMACION_COSTOS_V_1_0_0.md) valora 268 h a 
 - **Ejemplo de cálculo:** importes del EVM y CSI ilustrativo 81,25; no gastos pagados ni opinión obtenida mediante encuesta.
 - **Posterior:** video, exposición y aceptación formal; se documentan cuando ocurran.
 
-Las fuentes históricas y las evidencias anteriores se conservan intactas. La revisión no modifica la app, datos o Jira. No se publica automáticamente en GitHub.
+Se mantienen los informes y las imágenes seleccionadas; los archivos auxiliares retirados por el responsable no vuelven a incluirse en esta revisión. La revisión no modifica la app, datos o Jira. No se publica automáticamente en GitHub.
 
-[Control de rúbrica](anexos/CONTROL_RUBRICA_SEMANA16.md) · [Metodología](anexos/METODOLOGIA_Y_FUENTES.md) · [Historial](anexos/HISTORIAL_REVISIONES.md) · [Matriz de ambas consignas](anexos/MATRIZ_CONSIGNA_SEMANA16.md) · [Acciones de cierre](anexos/PENDIENTES_PARA_CIERRE.md).
+[Metodología](anexos/METODOLOGIA_Y_FUENTES.md) · [Historial](anexos/HISTORIAL_REVISIONES.md) · [Matriz de ambas consignas](anexos/MATRIZ_CONSIGNA_SEMANA16.md) · [Acciones de cierre](anexos/PENDIENTES_PARA_CIERRE.md).
 
 [← Volver al README Principal](../../README.md).
+
+## Video del proyecto
+
+[Resumen y enlace de Google Drive](../05%20Video%20proyecto/README.md). Se reserva una sola página para describir el proyecto y añadir el enlace; no se incluye guion ni se declara grabado el video.
+
+**Actualización de coherencia:** base estimada S/5 500, reserva separada S/550 y consulta Jira del 03/12 con 15/17 elementos Finalizada y 76/84 SP. Las imágenes históricas y los importes del ejercicio EVM conservan sus fechas y bases de cálculo.

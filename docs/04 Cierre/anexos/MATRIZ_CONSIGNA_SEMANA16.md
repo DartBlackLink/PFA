@@ -18,4 +18,4 @@
 | Demostración técnica | Guía y ensayos existentes. | Actividad posterior; no prueba una exposición ya realizada. |
 | MP4 | Fuera de esta intervención por instrucción del responsable. | Permanece exigencia de la consigna; no se declara entregado. |
 
-[PDF: restricciones y competencias](MATRIZ_RESTRICCIONES_Y_COMPETENCIAS.md) · [Control literal de rúbrica](CONTROL_RUBRICA_SEMANA16.md) · [README principal](../../../README.md).
+[PDF: restricciones y competencias](MATRIZ_RESTRICCIONES_Y_COMPETENCIAS.md) · [README principal](../../../README.md).

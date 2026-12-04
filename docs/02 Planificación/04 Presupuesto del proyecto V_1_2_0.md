@@ -62,7 +62,9 @@ Horizonte de análisis del caso: tres años. Con S/500,000 de inversión y S/120
 
 ## Gastos personales y control
 
-Flutter/Dart, PostgreSQL y Git: costo de licencia S/0; ello no significa costo total de operación cero. Figma, Jira, hosting, mapas, dominio, energía y hardware: presupuesto personal controlado por registro de compras. La guía de cierre solicita los comprobantes para calcular ejecución real. Registrar únicamente compras reales con fecha, proveedor, concepto, moneda, monto y comprobante; una tabla vacía significa sin registro, no sin gasto.
+Flutter/Dart, PostgreSQL y Git se utilizan sin canon de licencia; el esfuerzo de análisis, desarrollo, pruebas y soporte sí tiene valor económico. Figma, Jira, hosting, mapas, dominio, energía y hardware: presupuesto personal controlado por registro de compras. La guía de cierre solicita los comprobantes para calcular ejecución real. Registrar únicamente compras reales con fecha, proveedor, concepto, moneda, monto y comprobante; una tabla vacía significa sin registro, no sin gasto.
+
+**Aclaración de la entrega individual — 03/12/2026:** el cierre usa una estimación propia de S/5 500 de base (268 h × S/20 + S/140), reserva de gestión S/550 separada y ciclo de vida estimado S/9 000 a tres años. [Desglose y relación con Jira](../04%20Cierre/anexos/ESTIMACION_COSTOS_V_1_0_0.md). No se sustituye el marco profesional anterior ni se presenta esta estimación como gasto pagado.
 
 ## Gestión de la reserva
 
